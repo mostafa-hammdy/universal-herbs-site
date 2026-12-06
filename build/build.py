@@ -764,8 +764,7 @@ def build_product(p, lang):
              % ("../" if lang == "en" else "", t["home"], "../" if lang == "en" else "", t["products"], esc(name)))
     if lang == "ar":
         tail = "تُفرز وتُعبأ بمواصفات مكتوبة لكل شحنة، والحد الأدنى للطلب حاوية 40 قدم كاملة."
-        note_ar = (p.get("notes") or "").strip()
-        desc = ("%s %s" % (note_ar, tail)) if note_ar else ("%s من قسم %s. %s" % (name, sec_name(p, lang), tail))
+        desc = "%s — %s. %s" % (name, part_of(p, lang), tail)
         chips = [part_of(p, lang), origin_badge(p, lang), "حاوية 40 قدم"]
         spec_title, spec_lead = "بيانات المنتج", "الإطار الثابت لكل صنف. الأرقام والدرجات تُتفق لكل شحنة وتُكتب في عرض السعر."
         note_label = "ملاحظة"
@@ -786,8 +785,7 @@ def build_product(p, lang):
         cta = "اطلب عرض سعر"
     else:
         tail = "Graded and packed to a written specification for each shipment; minimum order is one full 40ft container."
-        note_en = (p.get("notes_en") or "").strip()
-        desc = ("%s %s" % (note_en, tail)) if note_en else ("%s, from the %s section. %s" % (name, sec_name(p, "en"), tail))
+        desc = "%s — %s. %s" % (name, part_of(p, "en"), tail)
         chips = [part_of(p, lang), origin_badge(p, lang), "40ft container"]
         spec_title, spec_lead = "Product data", "The fixed frame for this product. Figures and grades are agreed for each shipment and written into the quotation."
         note_label = "Note"
