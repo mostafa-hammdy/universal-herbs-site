@@ -260,7 +260,7 @@ T = {
    home="الرئيسية", products="المنتجات", part="الجزء المتداول", moq="الحد الأدنى للطلب",
    container="حاوية 40 قدم كاملة", ports="بورسعيد · السفاجا · الإسكندرية",
    placeholder="بيانات مؤقتة", ph="مؤقت", img="صورة مؤقتة",
-   footer_note="نموذج تصميم أولي — الصور والبيانات المؤقتة للعرض فقط",
+   footer_note="© 2026 يونيفرسال هيربس للتصدير",
    site="الموقع", sections="الأقسام", contact="التواصل", address="دائري الفيوم، محافظة الفيوم، مصر",
    phone="الهاتف", email="البريد", whatsapp="واتساب",
    rights="© 2026 يونيفرسال هيربس للتصدير · مدينة الفيوم، مصر",
@@ -273,7 +273,7 @@ T = {
    home="Home", products="Products", part="Part traded", moq="Minimum order",
    container="1 full 40ft container", ports="Port Said · Safaga · Alexandria",
    placeholder="Placeholder", ph="ph", img="Placeholder image",
-   footer_note="First-look design mockup — placeholder imagery and data",
+   footer_note="© 2026 Universal Herbs for Export",
    site="Site", sections="Sections", contact="Contact", address="Fayoum Ring Road, Fayoum Governorate, Egypt",
    phone="Phone", email="Email", whatsapp="WhatsApp",
    rights="© 2026 Universal Herbs for Export · Fayoum City, Egypt",
@@ -388,6 +388,16 @@ def photo_tag(pre, ph, alt, cls=""):
     return '<img class="%s" src="%sassets/img/products/%s" alt="%s" decoding="async">' % (
         cls, pre, ph, esc(alt))
 
+def type_plate(p, lang):
+    """No photograph: the botanical name set as the panel, no drawing."""
+    return ('<div class="type-plate"><span class="tp-latin" dir="ltr">%s</span></div>'
+            % esc(p["latin_name"]))
+
+def about_photo(lang):
+    pre = "../" if lang == "en" else ""
+    alt = ("كركديه مجفف سائب في دفعة جاهزة للتصدير" if lang == "ar" else "Dried hibiscus in bulk, a lot ready for export")
+    return '<img class="about-photo" src="%sassets/img/site/hibiscus-export.jpg" alt="%s" decoding="async">'
+
 def card(p, lang):
     pre = "../" if lang == "en" else ""
     t = T[lang]
@@ -411,8 +421,8 @@ def card(p, lang):
         search=esc((p["arabic_name"] + " " + p["english_name"] + " " + p["latin_name"] + " " + sec_name(p, lang)).lower()),
         tint=((" tint-" + ("a", "b", "c", "d")[abs(hash(p["id"])) % 4]) if not photo_for(p["id"]) else ""),
         plate=(photo_tag(pre, photo_for(p["id"]), ("%s — صورة المنتج" % p["arabic_name"]) if lang == "ar" else "%s — product photograph" % p["english_name"])
-               if photo_for(p["id"]) else plate(p)),
-        phnote=("" if photo_for(p["id"]) else '<span class="ph-note">%s</span>' % t["img"]),
+               if photo_for(p["id"]) else type_plate(p, lang)),
+        phnote="",
         badge=origin_badge(p, lang),
         primary=esc(primary), secondary=esc(secondary), sec_cls=sec_cls,
         secdir=' dir="rtl"' if lang == "en" else "",
@@ -507,6 +517,75 @@ def quote_band(lang):
 """ % dict(h=h, p=p, btn=btn, arrow=arrow(), wa=wa, fine=fine)
 
 # ---------------------------------------------------------------- art
+def hero_bg(lang):
+    """Botanical line shapes behind the hero: cream on the deep green, kept off the text."""
+    def umbel(x, y, rot, sc):
+        return ('<g transform="translate(%s %s) rotate(%s) scale(%s)">'
+                '<path d="M0 132C-2 88 2 44 0 0"/>'
+                '<path d="M0 0-52-30M0 0-30-46M0 0-8-54M0 0 16-52M0 0 40-40M0 0 56-24"/>'
+                '<circle cx="-52" cy="-30" r="3.4"/><circle cx="-30" cy="-46" r="3.4"/>'
+                '<circle cx="-8" cy="-54" r="3.4"/><circle cx="16" cy="-52" r="3.4"/>'
+                '<circle cx="40" cy="-40" r="3.4"/><circle cx="56" cy="-24" r="3.4"/></g>') % (x, y, rot, sc)
+
+    def sprig(x, y, rot, sc):
+        return ('<g transform="translate(%s %s) rotate(%s) scale(%s)">'
+                '<path d="M0 150C7 104 3 50 0 0"/>'
+                '<path d="M0 42c-27-3-44-17-48-40 25 3 44 15 48 40Z"/>'
+                '<path d="M0 76c27-3 44-17 48-40-25 3-44 15-48 40Z"/>'
+                '<path d="M0 110c-24-3-39-15-43-35 23 3 39 13 43 35Z"/></g>') % (x, y, rot, sc)
+
+    def frond(x, y, rot, sc):
+        needles = "".join('<path d="M0 %d l%s %d"/>' % (t, -26 if i % 2 else 26, -14) for i, t in enumerate(range(18, 168, 18)))
+        return ('<g transform="translate(%s %s) rotate(%s) scale(%s)">'
+                '<path d="M0 186C15 132 11 62 0 0"/>%s</g>') % (x, y, rot, sc, needles)
+
+    def ear(x, y, rot, sc):
+        seeds = "".join('<path d="M0 %d c%s -6 %s -12 %s -18"/>' % (t, -12 if i % 2 else 12, -16 if i % 2 else 16, -18 if i % 2 else 18)
+                        for i, t in enumerate(range(16, 150, 22)))
+        return ('<g transform="translate(%s %s) rotate(%s) scale(%s)">'
+                '<path d="M0 168C4 116 2 54 0 0"/>%s</g>') % (x, y, rot, sc, seeds)
+
+    def flower(x, y, rot, sc):
+        petals = "".join('<path d="M0 0c-31-15-45-44-34-73 27 7 43 31 34 73Z" transform="rotate(%d)"/>' % a
+                         for a in (0, 72, 144, 216, 288))
+        return ('<g transform="translate(%s %s) rotate(%s) scale(%s)">%s'
+                '<circle cx="0" cy="0" r="7"/><path d="M0 8C2 34 0 56 0 78"/></g>') % (x, y, rot, sc, petals)
+
+    def pods(x, y, rot, sc):
+        pod = "".join('<ellipse cx="%d" cy="%d" rx="9" ry="5" transform="rotate(-28 %d %d)"/>' % (dx, dy, dx, dy)
+                      for dx, dy in ((-14, 34), (14, 52), (-13, 72), (14, 90), (-12, 110)))
+        return ('<g transform="translate(%s %s) rotate(%s) scale(%s)">'
+                '<path d="M0 148C3 100 1 50 0 0"/>%s</g>') % (x, y, rot, sc, pod)
+
+    wide_en = "".join([
+        sprig(46, 96, 14, 0.9),
+        umbel(392, 118, 6, 0.62),
+        ear(676, 74, -18, 0.6),
+        frond(44, 852, -8, 0.95),
+        pods(300, 806, 10, 0.8),
+        ear(700, 858, 8, 0.7),
+        flower(1396, 118, 0, 0.6),
+        frond(1402, 846, 190, 0.7),
+    ])
+    narrow_en = "".join([
+        sprig(18, 34, 10, 0.5),
+        umbel(392, 118, -8, 0.42),
+        pods(30, 690, 8, 0.45),
+        flower(372, 640, 0, 0.4),
+    ])
+    if lang == "ar":
+        wide = '<g transform="translate(1440 0) scale(-1 1)">%s</g>' % wide_en
+        narrow = '<g transform="translate(390 0) scale(-1 1)">%s</g>' % narrow_en
+    else:
+        wide, narrow = wide_en, narrow_en
+    return ('<div class="hero-bg" aria-hidden="true">'
+            '<svg class="wide" viewBox="0 0 1440 860" preserveAspectRatio="xMidYMid slice" focusable="false">'
+            '<g stroke="#F4EEDF" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.15" opacity=".17">%s</g></svg>'
+            '<svg class="narrow" viewBox="0 0 390 760" preserveAspectRatio="xMidYMid slice" focusable="false">'
+            '<g stroke="#F4EEDF" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.1" opacity=".15">%s</g></svg></div>'
+            ) % (wide, narrow)
+
+
 def hero_art():
     return """<svg class="art" viewBox="0 0 500 540" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
 <g stroke="#8B7850" fill="none" stroke-linecap="round" stroke-linejoin="round">
@@ -626,7 +705,7 @@ def build_home(lang):
     doc += header(lang, "index.html")
     doc += """
 <main id="main">
-<section class="hero">
+<section class="hero">%(bg)s
   <div class="wrap hero-in">
     <div>
       <div class="eyebrow"><span dir="ltr">Fayoum &middot; Egypt</span></div>
@@ -635,7 +714,7 @@ def build_home(lang):
       <div class="hero-cta">%(ctas)s</div>
       <div class="hero-meta">%(meta)s</div>
     </div>
-    <div class="hero-visual">%(art)s<div class="hero-tag">%(tag)s</div></div>
+    <div class="hero-visual hero-photo"><img src="%(pre)sassets/img/site/hero-hibiscus.jpg" alt="%(hero_alt)s" decoding="async"><div class="hero-tag">%(tag)s</div></div>
   </div>
 </section>
 
@@ -656,7 +735,7 @@ def build_home(lang):
 
 <section class="section about" id="about">
   <div class="wrap about-in">
-    <div class="about-art">%(fields)s<div class="ph-note">Placeholder &middot; Fayoum fields</div></div>
+    <div class="about-art about-art--photo">%(fields)s</div>
     <div>
       <div class="eyebrow"><span dir="ltr">Origin</span></div>
       <h2>%(about_h)s</h2>
@@ -668,10 +747,12 @@ def build_home(lang):
 </section>
 %(quote)s
 </main>
-%(footer)s""" % dict(h1=h1, lead=lead, ctas=ctas, meta=meta, art=hero_art(), tag=("<b>صورة مؤقتة</b> مزارع الفيوم" if lang == "ar" else "<b>Placeholder</b> Fayoum farms, Egypt"),
+%(footer)s""" % dict(h1=h1, lead=lead, ctas=ctas, meta=meta, bg=hero_bg(lang), art=hero_art(), tag=("<b>كركديه سائب</b> مُفرز وجاهز للتعبئة" if lang == "ar" else "<b>Bulk hibiscus</b> graded and ready for packing"),
+                     pre=("../" if lang == "en" else ""),
+                     hero_alt=("كركديه مجفف سائب — دفعة جاهزة للفرز والتعبئة" if lang == "ar" else "Dried hibiscus in bulk, a graded lot ready for packing"),
                      trust_label="لماذا نحن" if lang == "ar" else "Why us", trust=trust_html,
                      cat_h="محاصيلنا" if lang == "ar" else "What we supply", sec_lead=sec_lead, groups=groups,
-                     all=t["all"], arrow=arrow(), fields=fields_art(), about_h=about_h, about_p=about_p,
+                     all=t["all"], arrow=arrow(), fields=about_photo(lang), about_h=about_h, about_p=about_p,
                      qual=qual_html, about_btn=about_btn, qual_btn=qual_btn, quote=quote_band(lang), footer=footer(lang, "index.html"))
     return doc
 
@@ -818,7 +899,7 @@ def build_product(p, lang):
 <div class="wrap">%(hero)s</div>
 <section class="p-hero">
   <div class="wrap p-hero-in">
-    <div class="p-media">%(plate)s%(phnote)s</div>
+    <div class="p-media%(mcls)s">%(plate)s%(phnote)s</div>
     <div class="p-head">
       <div class="eyebrow"><span dir="ltr">%(section)s</span></div>
       <h1>%(name)s</h1>
@@ -866,8 +947,9 @@ def build_product(p, lang):
 </main>
 %(footer)s""" % dict(hero='<nav class="crumbs" aria-label="%s">%s</nav>' % ("مسار التصفح" if lang == "ar" else "Breadcrumb", crumb),
                      plate=(photo_tag("../" if lang == "en" else "", photo_for(p["id"]), ("%s — صورة المنتج" % p["arabic_name"]) if lang == "ar" else "%s — product photograph" % p["english_name"])
-                            if photo_for(p["id"]) else plate(p)),
-                     phnote=("" if photo_for(p["id"]) else '<div class="ph-note">Placeholder &middot; %s</div>' % t["img"]),
+                            if photo_for(p["id"]) else type_plate(p, lang)),
+                     mcls=("" if photo_for(p["id"]) else " p-media--type"),
+                     phnote="",
                      img=t["img"], section=esc(SECTIONS[p["section"]][1]), name=esc(name),
                      ldir=' dir="ltr"' if lang == "ar" else "", latin=esc(p["latin_name"]), desc=esc(desc),
                      chips="".join('<span class="chip">%s</span>' % c for c in chips), cta=cta, arrow=arrow(),
@@ -899,9 +981,9 @@ def build_about(lang):
       </div>
       <p class="more"><a class="btn btn-outline" href="why-fayoum.html">لماذا الفيوم</a></p>
     </div>
-    <div class="about-art">%(fields)s<div class="ph-note">Placeholder &middot; Fayoum fields</div></div>
+    <div class="about-art about-art--photo">%(fields)s</div>
   </div>
-</section>""" % dict(fields=fields_art())
+</section>""" % dict(fields=about_photo(lang))
         title = "عن الشركة — يونيفرسال هيربس"
         desc = "يونيفرسال هيربس للتصدير: شركة تصدير أعشاب وتوابل وصموغ من مدينة الفيوم، مصر، تأسست 2025."
     else:
@@ -921,9 +1003,9 @@ def build_about(lang):
       </div>
       <p class="more"><a class="btn btn-outline" href="why-fayoum.html">Why Fayoum</a></p>
     </div>
-    <div class="about-art">%(fields)s<div class="ph-note">Placeholder &middot; Fayoum fields</div></div>
+    <div class="about-art about-art--photo">%(fields)s</div>
   </div>
-</section>""" % dict(fields=fields_art())
+</section>""" % dict(fields=about_photo(lang))
         title = "About — Universal Herbs"
         desc = "Universal Herbs for Export: an exporter of herbs, spices and gums based in Fayoum City, Egypt, established 2025."
     return simple_page(lang, "about.html", title, desc, body)

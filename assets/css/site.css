@@ -161,6 +161,10 @@ ul{margin:0; padding:0; list-style:none}
   background-image:radial-gradient(rgba(250,246,236,.055) 1px, transparent 1px);
   background-size:22px 22px; opacity:.5;
 }
+.hero-bg{position:absolute; inset:0; z-index:0; pointer-events:none}
+.hero-bg svg{position:absolute; inset:0; width:100%; height:100%}
+.hero-bg .narrow{display:none}
+@media (max-width:760px){.hero-bg .wide{display:none}.hero-bg .narrow{display:block}}
 .hero-in{position:relative; z-index:1; display:grid; grid-template-columns:1.08fr .92fr; gap:70px; align-items:center}
 .hero h1{color:var(--cream); margin-top:26px; max-width:15ch}
 .lang-en .hero h1{max-width:13ch}
@@ -187,6 +191,21 @@ ul{margin:0; padding:0; list-style:none}
   box-shadow:0 40px 80px -50px rgba(0,0,0,.7);
 }
 .hero-visual .art{position:absolute; inset:0; width:100%; height:100%}
+.hero-photo img{position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block}
+.hero-photo::after{content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(180deg, rgba(18,58,43,.10) 0%, rgba(18,58,43,0) 45%, rgba(18,58,43,.28) 100%)}
+.about-art--photo{position:relative; overflow:hidden}
+.about-photo{width:100%; height:100%; object-fit:cover; display:block; border-radius:var(--radius)}
+.type-plate{position:absolute; inset:0; display:flex; align-items:center; justify-content:center; padding:18px 16px; text-align:center;
+  background:linear-gradient(160deg,#F7F0E0 0%, #EFE3CB 60%, #E9DBBE 100%)}
+.type-plate::before{content:""; position:absolute; inset:12px; border:1px solid rgba(20,38,28,.13); border-radius:2px}
+.type-plate .tp-latin{position:relative; font-family:var(--font-serif, Georgia, serif); font-style:italic; font-size:15px; line-height:1.5;
+  color:#6C6A4E; letter-spacing:.02em; max-width:20ch}
+.p-media--type{position:relative}
+.card-media{position:relative}
+.card-media .type-plate{background:linear-gradient(160deg,#F7F0E0 0%, #EFE3CB 60%, #E9DBBE 100%)}
+.p-media--type .type-plate{position:relative; aspect-ratio:4/5}
+.p-media--type .tp-latin{font-size:20px; max-width:18ch}
 .hero-tag{
   position:absolute; inset-inline-start:18px; bottom:18px;
   background:rgba(255,252,245,.86); border:1px solid rgba(20,38,28,.10);
