@@ -1,0 +1,498 @@
+[
+  {
+    "id": "hibiscus",
+    "arabic_name": "كركديه",
+    "english_name": "Hibiscus (Roselle)",
+    "latin_name": "Hibiscus sabdariffa L.",
+    "part_traded": "dried calyces",
+    "traded_form": null,
+    "section": "medicinal_aromatic",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "الكركديه مش بيتزرع في الفيوم؛ مصدره أسوان والصعيد والسودان.",
+    "notes_en": "Hibiscus is not grown in Fayoum; sourced from Upper Egypt and Sudan.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/3152582"
+    ],
+    "pending": []
+  },
+  {
+    "id": "basil",
+    "arabic_name": "ريحان",
+    "english_name": "Basil",
+    "latin_name": "Ocimum basilicum L.",
+    "part_traded": "dried leaves and aerial parts",
+    "traded_form": null,
+    "section": "medicinal_aromatic",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/2927096"
+    ],
+    "pending": []
+  },
+  {
+    "id": "spearmint",
+    "arabic_name": "نعناع",
+    "english_name": "Spearmint",
+    "latin_name": "Mentha spicata L.",
+    "part_traded": "dried leaves",
+    "traded_form": null,
+    "section": "medicinal_aromatic",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": "النعناع المتعارف عليه في التصدير المصري هو النعناع البستاني (سبيرمنت). النعناع الفلفلي منتج منفصل.",
+    "notes_en": "The mint sold in Egyptian export is spearmint (Mentha spicata). Peppermint (Mentha x piperita) is a separate product.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/2927175"
+    ],
+    "pending": []
+  },
+  {
+    "id": "marjoram",
+    "arabic_name": "بردقوش",
+    "english_name": "Marjoram",
+    "latin_name": "Origanum majorana L.",
+    "part_traded": "dried leaves and flowering tops",
+    "traded_form": null,
+    "section": "medicinal_aromatic",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": "البردقوش (مارجورام) مش أوريجانو ولا زعتر.",
+    "notes_en": "Marjoram, not oregano or zaatar.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/2926615"
+    ],
+    "pending": []
+  },
+  {
+    "id": "parsley",
+    "arabic_name": "بقدونس",
+    "english_name": "Parsley",
+    "latin_name": "Petroselinum crispum (Mill.) Fuss",
+    "part_traded": "dried leaves and seed",
+    "traded_form": "leaf and seed",
+    "section": "medicinal_aromatic",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/7828157"
+    ],
+    "pending": []
+  },
+  {
+    "id": "dill",
+    "arabic_name": "شبت",
+    "english_name": "Dill",
+    "latin_name": "Anethum graveolens L.",
+    "part_traded": "dried herb (leaf) and seed",
+    "traded_form": "leaf and seed",
+    "section": "medicinal_aromatic",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/3034646"
+    ],
+    "pending": []
+  },
+  {
+    "id": "chamomile",
+    "arabic_name": "بابونج",
+    "english_name": "Chamomile",
+    "latin_name": "Matricaria chamomilla L.",
+    "part_traded": "dried flower heads",
+    "traded_form": null,
+    "section": "medicinal_aromatic",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": "البابونج المصري هو الألماني (Matricaria chamomilla).",
+    "notes_en": "Egyptian chamomile is German chamomile (Matricaria chamomilla); Roman chamomile is a different species.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/8370958"
+    ],
+    "pending": []
+  },
+  {
+    "id": "lemongrass",
+    "arabic_name": "ليمون جراس",
+    "english_name": "Lemongrass",
+    "latin_name": "Cymbopogon citratus (DC.) Stapf",
+    "part_traded": "dried leaves",
+    "traded_form": null,
+    "section": "medicinal_aromatic",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/2705275"
+    ],
+    "pending": []
+  },
+  {
+    "id": "arugula",
+    "arabic_name": "جرجير",
+    "english_name": "Arugula (Rocket)",
+    "latin_name": "Eruca vesicaria (L.) Cav.",
+    "part_traded": null,
+    "traded_form": null,
+    "section": "medicinal_aromatic",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "الشكل المتداول (ورق مجفف ولا بذرة) لسه محتاج تأكيد.",
+    "notes_en": "Traded form not confirmed yet (dried leaf or seed).",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/5375920"
+    ],
+    "pending": [
+      "traded_form"
+    ]
+  },
+  {
+    "id": "liquorice",
+    "arabic_name": "عرقسوس",
+    "english_name": "Liquorice Root",
+    "latin_name": "Glycyrrhiza glabra L.",
+    "part_traded": "roots",
+    "traded_form": null,
+    "section": "medicinal_aromatic",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/2965732"
+    ],
+    "pending": []
+  },
+  {
+    "id": "cumin",
+    "arabic_name": "كمون",
+    "english_name": "Cumin",
+    "latin_name": "Cuminum cyminum L.",
+    "part_traded": "seeds",
+    "traded_form": null,
+    "section": "spices_and_seeds",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/3034775"
+    ],
+    "pending": []
+  },
+  {
+    "id": "caraway",
+    "arabic_name": "كرويا",
+    "english_name": "Caraway",
+    "latin_name": "Carum carvi L.",
+    "part_traded": "seeds",
+    "traded_form": null,
+    "section": "spices_and_seeds",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/3034714"
+    ],
+    "pending": []
+  },
+  {
+    "id": "fennel",
+    "arabic_name": "شمر",
+    "english_name": "Fennel",
+    "latin_name": "Foeniculum vulgare Mill.",
+    "part_traded": "seeds",
+    "traded_form": null,
+    "section": "spices_and_seeds",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/3034922"
+    ],
+    "pending": []
+  },
+  {
+    "id": "anise",
+    "arabic_name": "ينسون",
+    "english_name": "Anise",
+    "latin_name": "Pimpinella anisum L.",
+    "part_traded": "seeds",
+    "traded_form": null,
+    "section": "spices_and_seeds",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/8080300"
+    ],
+    "pending": []
+  },
+  {
+    "id": "nigella",
+    "arabic_name": "حبة البركة",
+    "english_name": "Black Seed (Nigella)",
+    "latin_name": "Nigella sativa L.",
+    "part_traded": "seeds",
+    "traded_form": null,
+    "section": "spices_and_seeds",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/5371700"
+    ],
+    "pending": []
+  },
+  {
+    "id": "fenugreek",
+    "arabic_name": "حلبة",
+    "english_name": "Fenugreek",
+    "latin_name": "Trigonella foenum-graecum L.",
+    "part_traded": "seeds",
+    "traded_form": null,
+    "section": "spices_and_seeds",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/5360475"
+    ],
+    "pending": []
+  },
+  {
+    "id": "coriander",
+    "arabic_name": "كسبرة",
+    "english_name": "Coriander",
+    "latin_name": "Coriandrum sativum L.",
+    "part_traded": "seed and leaf",
+    "traded_form": "seed and leaf",
+    "section": "spices_and_seeds",
+    "origin_claim": "own farms and farmer network in Fayoum",
+    "origin_claim_ar": "مزارعنا وشبكة المزارعين في الفيوم",
+    "notes": "بيتباع في صورتين: حب وورق، وكل واحد بيتباع لوحده.",
+    "notes_en": "Sold in two forms, seed and leaf, each traded separately.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/3034871"
+    ],
+    "pending": []
+  },
+  {
+    "id": "chili",
+    "arabic_name": "الشطة",
+    "english_name": "Chili / Paprika (Crushed Red Pepper)",
+    "latin_name": "Capsicum annuum L.",
+    "part_traded": "dried fruits (pods), whole, crushed or powdered",
+    "traded_form": null,
+    "section": "spices_and_seeds",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "الشطة والبابريكا نفس النوع، والاسم التجاري حسب الحرارة ودرجة اللون.",
+    "notes_en": "Chili and paprika are the same species; the trade name follows heat level and ASTA colour.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/2932944"
+    ],
+    "pending": []
+  },
+  {
+    "id": "castor",
+    "arabic_name": "خروع",
+    "english_name": "Castor Seed",
+    "latin_name": "Ricinus communis L.",
+    "part_traded": "seeds and pressed oil",
+    "traded_form": null,
+    "section": "industrial_seed",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "الخروع بذور وزيت صناعي، مش للأكل.",
+    "notes_en": "Industrial seed and oil. Not for food use.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/5380041"
+    ],
+    "pending": []
+  },
+  {
+    "id": "onion-seed",
+    "arabic_name": "بذور بصل",
+    "english_name": "Onion Seed",
+    "latin_name": "Allium cepa L.",
+    "part_traded": "seeds",
+    "traded_form": null,
+    "section": "industrial_seed",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "بذور البصل للتصنيع، والسوق بيطلبها كمان تقاوي.",
+    "notes_en": "Supplied for processing; also traded as sowing seed on request.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/2857697"
+    ],
+    "pending": []
+  },
+  {
+    "id": "radish-seed",
+    "arabic_name": "بذر فجل",
+    "english_name": "Radish Seed",
+    "latin_name": "Raphanus sativus L.",
+    "part_traded": "seeds",
+    "traded_form": null,
+    "section": "industrial_seed",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "بذر الفجل للتصنيع، والسوق بيطلبه كمان تقاوي.",
+    "notes_en": "Supplied for processing; also traded as sowing seed on request.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/7678610"
+    ],
+    "pending": []
+  },
+  {
+    "id": "jojoba",
+    "arabic_name": "جوجوبا",
+    "english_name": "Jojoba",
+    "latin_name": "Simmondsia chinensis (Link) C.K.Schneid.",
+    "part_traded": "seeds and cold-pressed oil",
+    "traded_form": null,
+    "section": "industrial_seed",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "الجوجوبا زيت/شمع صناعي مش عشب طبي.",
+    "notes_en": "Industrial wax/oil crop, not a medicinal herb.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/5361949"
+    ],
+    "pending": []
+  },
+  {
+    "id": "faba-bean",
+    "arabic_name": "فول",
+    "english_name": "Faba Beans (Broad Beans)",
+    "latin_name": "Vicia faba L.",
+    "part_traded": "dried seeds",
+    "traded_form": null,
+    "section": "food",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/2974832"
+    ],
+    "pending": []
+  },
+  {
+    "id": "dry-bean",
+    "arabic_name": "فاصوليا",
+    "english_name": "Dry Beans (White Beans)",
+    "latin_name": "Phaseolus vulgaris L.",
+    "part_traded": "dried seeds",
+    "traded_form": null,
+    "section": "food",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": null,
+    "notes_en": null,
+    "latin_source_urls": [
+      "https://www.gbif.org/species/5350452"
+    ],
+    "pending": []
+  },
+  {
+    "id": "sesame",
+    "arabic_name": "سمسم",
+    "english_name": "Sesame",
+    "latin_name": "Sesamum indicum L.",
+    "part_traded": "seeds",
+    "traded_form": null,
+    "section": "food",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "السمسم غذائي وزيوت (طحينة وحلاوة).",
+    "notes_en": "Food and oil use: tahini, halva, pressed oil.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/3172622"
+    ],
+    "pending": []
+  },
+  {
+    "id": "dates",
+    "arabic_name": "تمر",
+    "english_name": "Dates",
+    "latin_name": "Phoenix dactylifera L.",
+    "part_traded": "fruit",
+    "traded_form": null,
+    "section": "food",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "الأصناف حسب المتاح وطلب المشتري.",
+    "notes_en": "Varieties follow availability and the buyer's request.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/6109699"
+    ],
+    "pending": []
+  },
+  {
+    "id": "frankincense",
+    "arabic_name": "اللبان الدكر",
+    "english_name": "Frankincense (Olibanum)",
+    "latin_name": "Boswellia sacra Flück.",
+    "part_traded": "resin (oleo-gum-resin) tears",
+    "traded_form": null,
+    "section": "gums_dyes",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "اللبان مش محصول مصري؛ بييجي من السودان والصومال وعمان واليمن.",
+    "notes_en": "Not an Egyptian crop; imported from Sudan, Somalia, Oman and Yemen.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/8330171"
+    ],
+    "pending": []
+  },
+  {
+    "id": "gum-arabic",
+    "arabic_name": "الصمغ العربي",
+    "english_name": "Gum Arabic",
+    "latin_name": "Senegalia senegal (L.) Britton (hashab) / Vachellia seyal (Delile) P.J.H.Hurter (talha)",
+    "part_traded": "gum (dried exudate)",
+    "traded_form": null,
+    "section": "gums_dyes",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "الصمغ العربي بيتورد ويتعاد تصديره؛ أشهر نوعين الهشاب والطلح.",
+    "notes_en": "Traded and re-exported; the two common grades are hashab and talha.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/3977346",
+      "https://www.gbif.org/species/3974722"
+    ],
+    "pending": []
+  },
+  {
+    "id": "henna",
+    "arabic_name": "الحنة",
+    "english_name": "Henna",
+    "latin_name": "Lawsonia inermis L.",
+    "part_traded": "dried powdered leaves",
+    "traded_form": null,
+    "section": "gums_dyes",
+    "origin_claim": "Sourced from selected Egyptian farms and trusted regional suppliers; origin confirmed per batch.",
+    "origin_claim_ar": "من مزارع مصرية مختارة وموردين إقليميين موثوقين، والمصدر بيتأكد لكل شحنة.",
+    "notes": "الحنة صبغة نباتية مش عشب طبي.",
+    "notes_en": "A dye plant, not a medicinal herb.",
+    "latin_source_urls": [
+      "https://www.gbif.org/species/5420912"
+    ],
+    "pending": []
+  }
+]
