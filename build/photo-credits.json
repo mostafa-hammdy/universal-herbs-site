@@ -138,5 +138,41 @@
   "caption": "Dried dates on a white surface",
   "stock": true,
   "size": 140661
+ },
+ "caraway": {
+  "file": "assets/img/products/caraway.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Caraway_Seed.jpg",
+  "licence": "CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "OttawaAC",
+  "caption": "Caraway Seed",
+  "stock": true,
+  "credit_required": true,
+  "size": 57182
+ },
+ "liquorice": {
+  "file": "assets/img/products/liquorice.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Glycyrrhiza_glabra_(Pile_of_Spanish_wood_chips).jpg",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Erin Silversmith",
+  "caption": "Glycyrrhiza glabra (Pile of Spanish wood chips)",
+  "stock": true,
+  "credit_required": true,
+  "size": 193256
+ },
+ "frankincense": {
+  "file": "assets/img/products/frankincense.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Frankincense.JPG",
+  "licence": "Public domain",
+  "licence_url": "",
+  "author": "No machine-readable author provided. Gaius Cornelius assumed (based on copyright claims).",
+  "caption": "Frankincense",
+  "stock": true,
+  "credit_required": false,
+  "size": 167820
  }
 }

@@ -376,6 +376,21 @@ def arrow():
 IMG_ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "assets", "img")
 PHOTO_EXT = (".jpg", ".jpeg", ".png", ".webp")
 
+CREDITS_PATH = os.path.join(ROOT, "build", "photo-credits.json")
+CREDITS = json.load(open(CREDITS_PATH, encoding="utf-8")) if os.path.exists(CREDITS_PATH) else {}
+
+
+def credit_line(pid, lang):
+    """Short attribution for CC BY / CC BY-SA photography, per licence terms."""
+    c = CREDITS.get(pid) or {}
+    if not c.get("credit_required"):
+        return ""
+    who, lic, src = c.get("author", ""), c.get("licence", ""), c.get("source", "")
+    label = "الصورة" if lang == "ar" else "Photo"
+    txt = "%s: %s, %s, via %s" % (label, who, lic, src) if lang == "ar" else "%s: %s, %s, via %s" % (label, who, lic, src)
+    return '<p class="photo-credit" dir="ltr">%s</p>' % esc(txt)
+
+
 def photo_for(pid):
     """Drop assets/img/products/<product-id>.jpg to replace the botanical plate with a photo."""
     for ext in PHOTO_EXT:
@@ -899,7 +914,7 @@ def build_product(p, lang):
 <div class="wrap">%(hero)s</div>
 <section class="p-hero">
   <div class="wrap p-hero-in">
-    <div class="p-media%(mcls)s">%(plate)s%(phnote)s</div>
+    <figure class="p-fig"><div class="p-media%(mcls)s">%(plate)s</div>%(phnote)s</figure>
     <div class="p-head">
       <div class="eyebrow"><span dir="ltr">%(section)s</span></div>
       <h1>%(name)s</h1>
@@ -949,7 +964,7 @@ def build_product(p, lang):
                      plate=(photo_tag("../" if lang == "en" else "", photo_for(p["id"]), ("%s — صورة المنتج" % p["arabic_name"]) if lang == "ar" else "%s — product photograph" % p["english_name"])
                             if photo_for(p["id"]) else type_plate(p, lang)),
                      mcls=("" if photo_for(p["id"]) else " p-media--type"),
-                     phnote="",
+                     phnote=credit_line(p["id"], lang),
                      img=t["img"], section=esc(SECTIONS[p["section"]][1]), name=esc(name),
                      ldir=' dir="ltr"' if lang == "ar" else "", latin=esc(p["latin_name"]), desc=esc(desc),
                      chips="".join('<span class="chip">%s</span>' % c for c in chips), cta=cta, arrow=arrow(),

@@ -33,8 +33,8 @@ Bulk, unbranded material only. Crop it out or leave the photo out.
 
 ## Photography: what is on the site now
 
-Seventeen of the 29 products carry a photograph; the other twelve still show the botanical
-plate. Every photo drops out the same way: delete `assets/img/products/<id>.jpg` and rebuild.
+Twenty of the 29 products carry a photograph; the other nine show the typographic panel
+(product name and botanical name on a cream plate, no drawing). Every photo drops out the same way: delete `assets/img/products/<id>.jpg` and rebuild.
 
 **The client's own photos (3)** - keep these, do not replace with stock:
 
@@ -68,11 +68,20 @@ against the botanical name on that product page.
 | `dates` | Dried dates on a white surface | https://www.pexels.com/photo/dried-dates-on-white-surface-12042620/ |
 Machine-readable copy of the same list, with photo ids: `build/photo-credits.json`.
 
-**Left as line art (12)** - no free-licence photo could be verified as the right species or the
-right traded form, so the plate stays: arugula, liquorice root, caraway, anise, fenugreek,
-castor seed, onion seed, radish seed, jojoba, frankincense, gum arabic, henna.
-Frankincense and gum arabic were searched specifically; the only resin photos available either
-carried a visible brand mark or could not be tied to the species.
+**Wikimedia Commons (3)** - CC BY-SA and public domain. CC BY-SA requires attribution, so each
+product page carries a one-line credit under the photo and the same details are in
+`build/photo-credits.json` (author, licence, licence URL, file page).
+
+| Product id | File page | Author | Licence |
+|---|---|---|---|
+| `caraway` | https://commons.wikimedia.org/wiki/File:Caraway_Seed.jpg | OttawaAC | CC BY-SA 3.0 |
+| `liquorice` | https://commons.wikimedia.org/wiki/File:Glycyrrhiza_glabra_(Pile_of_Spanish_wood_chips).jpg | Erin Silversmith | CC BY-SA 4.0 |
+| `frankincense` | https://commons.wikimedia.org/wiki/File:Frankincense.JPG | Gaius Cornelius | Public domain |
+
+**Still on the typographic panel (9)** - no free-licence photo has been verified as the right
+species and the right traded form yet: anise, fenugreek, castor seed, onion seed, radish seed,
+arugula, jojoba, gum arabic, henna. A wrong species is worse than no photo: Commons only offers
+star anise (Illicium verum) for anise, and a botanical drawing for jojoba.
 
 ## Logo
 
