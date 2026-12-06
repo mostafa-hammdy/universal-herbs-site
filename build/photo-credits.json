@@ -233,13 +233,13 @@
  "jojoba": {
   "file": "assets/img/products/jojoba.jpg",
   "source": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Jojoba.jpg",
-  "licence": "CC CC BY 2.0",
-  "licence_url": "https://creativecommons.org/licenses/by/2.0",
-  "author": "Kenneth Bosma",
-  "caption": "Jojoba",
+  "page": "https://commons.wikimedia.org/wiki/File:JojobaOil.png",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
+  "author": "Itineranttrader (Wikimedia Commons)",
+  "caption": "Jojoba (Simmondsia chinensis) cold-pressed oil in a clear glass vial",
   "stock": true,
-  "credit_required": true
+  "credit_required": false
  },
  "gum-arabic": {
   "file": "assets/img/products/gum-arabic.jpg",
@@ -265,11 +265,12 @@
  "henna": {
   "file": "assets/img/products/henna.jpg",
   "source": "Wikimedia Commons",
-  "page": "https://commons.wikimedia.org/wiki/File:Henna_(Lawsonia_inermis).jpg",
-  "licence": "CC BY-SA 3.0",
-  "author": "Mokkie",
-  "caption": "Henna (Lawsonia inermis)",
+  "page": "https://commons.wikimedia.org/wiki/File:Henna_for_hair.jpg",
+  "licence": "Public domain",
+  "licence_url": "https://commons.wikimedia.org/wiki/Commons:Copyright_tags#Public_domain",
+  "author": "A.I. (Wikimedia Commons)",
+  "caption": "Henna for hair - green henna powder (Lawsonia inermis)",
   "stock": true,
-  "credit_required": true
+  "credit_required": false
  }
 }

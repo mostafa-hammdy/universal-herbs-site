@@ -98,8 +98,8 @@ the site now has a real photograph. Details for each, including the source page,
 | `fenugreek` | Fenugreek seeds(মেথি) | Atudu | CC BY-SA 4.0 |
 | `frankincense` | Frankincense | No machine-readable author provided. Gaius Cornelius assumed (based on copyright claims). | Public domain |
 | `gum-arabic` | Gummi arabicum pieces and powder | Simon A. Eugster | CC CC BY-SA 3.0 |
-| `henna` | Henna (Lawsonia inermis) | Mokkie | CC BY-SA 3.0 |
-| `jojoba` | Jojoba | Kenneth Bosma | CC CC BY 2.0 |
+| `henna` | Henna for hair (green henna powder, *Lawsonia inermis*) | A.I. | Public domain |
+| `jojoba` | Jojoba (*Simmondsia chinensis*) cold-pressed oil in a clear glass vial | Itineranttrader | Public domain |
 | `liquorice` | Glycyrrhiza glabra (Pile of Spanish wood chips) | Erin Silversmith | CC BY-SA 4.0 |
 | `marjoram` | Dried marjoram herb in a spoon |  | Pexels Licence (free to use, no attribution required) |
 | `nigella` | Nigella sativa seeds on a spoon |  | Pexels Licence (free to use, no attribution required) |
