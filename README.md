@@ -52,7 +52,7 @@ against the botanical name on that product page.
 
 | Product id | Caption on the source page | Source page |
 |---|---|---|
-| `basil` | Basil leaves in a bowl | https://www.pexels.com/photo/basil-leaves-in-bowl-2575372/ |
+| `basil` | Fresh basil leaves, close up | https://www.pexels.com/photo/fresh-organic-basil-leaves-background-35971056/ |
 | `spearmint` | Spearmint leaves, close-up | https://www.pexels.com/photo/spearmint-in-close-up-photography-12109741/ |
 | `marjoram` | Dried marjoram herb in a spoon | https://www.pexels.com/photo/close-up-of-marjoram-herb-in-teaspoon-35809382/ |
 | `parsley` | Fresh parsley leaves | https://www.pexels.com/photo/fresh-green-parsley-leaves-in-abundance-38571488/ |
@@ -61,12 +61,11 @@ against the botanical name on that product page.
 | `cumin` | Close-up of cumin seeds | https://www.pexels.com/photo/close-up-of-cumin-seeds-essential-indian-spice-40347172/ |
 | `nigella` | Nigella sativa seeds on a spoon | https://www.pexels.com/photo/close-up-of-nigella-sativa-seeds-on-spoon-35809380/ |
 | `coriander` | Coriander seeds on a dark surface | https://www.pexels.com/photo/coriander-seeds-on-black-surface-14430641/ |
-| `chili` | Red chilli pepper and crushed chilli powder in a marble bowl | https://www.pexels.com/photo/red-chili-pepper-and-powder-in-marble-bowl-33440712/ |
+| `chili` | Close-up of dried red chilli peppers | https://www.pexels.com/photo/close-up-of-dried-red-chili-peppers-30688211/ |
 | `faba-bean` | Dried fava beans piled together | https://www.pexels.com/photo/close-up-of-fava-beans-piled-together-30688215/ |
 | `dry-bean` | Pile of dried white beans | https://www.pexels.com/photo/273838/ |
 | `sesame` | Heap of raw sesame seeds | https://www.pexels.com/photo/close-up-of-heap-of-raw-sesame-seeds-41270637/ |
-| `dates` | Dates in a bowl on a wooden board | https://www.pexels.com/photo/a-dates-on-ceramic-bowl-4499229/ |
-
+| `dates` | Dried dates on a white surface | https://www.pexels.com/photo/dried-dates-on-white-surface-12042620/ |
 Machine-readable copy of the same list, with photo ids: `build/photo-credits.json`.
 
 **Left as line art (12)** - no free-licence photo could be verified as the right species or the

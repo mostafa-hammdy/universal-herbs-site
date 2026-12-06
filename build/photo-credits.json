@@ -2,12 +2,12 @@
  "basil": {
   "file": "assets/img/products/basil.jpg",
   "source": "Pexels",
-  "photo_id": "2575372",
-  "page": "https://www.pexels.com/photo/basil-leaves-in-bowl-2575372/",
+  "photo_id": "35971056",
+  "page": "https://www.pexels.com/photo/fresh-organic-basil-leaves-background-35971056/",
   "licence": "Pexels Licence (free to use, no attribution required)",
-  "caption": "Basil leaves in a bowl",
+  "caption": "Fresh basil leaves, close up",
   "stock": true,
-  "size": 274022
+  "size": 254503
  },
  "spearmint": {
   "file": "assets/img/products/spearmint.jpg",
@@ -92,12 +92,12 @@
  "chili": {
   "file": "assets/img/products/chili.jpg",
   "source": "Pexels",
-  "photo_id": "33440712",
-  "page": "https://www.pexels.com/photo/red-chili-pepper-and-powder-in-marble-bowl-33440712/",
+  "photo_id": "30688211",
+  "page": "https://www.pexels.com/photo/close-up-of-dried-red-chili-peppers-30688211/",
   "licence": "Pexels Licence (free to use, no attribution required)",
-  "caption": "Red chilli pepper and crushed chilli powder in a marble bowl",
+  "caption": "Close-up of dried red chilli peppers",
   "stock": true,
-  "size": 42154
+  "size": 110047
  },
  "faba-bean": {
   "file": "assets/img/products/faba-bean.jpg",
@@ -132,11 +132,11 @@
  "dates": {
   "file": "assets/img/products/dates.jpg",
   "source": "Pexels",
-  "photo_id": "4499229",
-  "page": "https://www.pexels.com/photo/a-dates-on-ceramic-bowl-4499229/",
+  "photo_id": "12042620",
+  "page": "https://www.pexels.com/photo/dried-dates-on-white-surface-12042620/",
   "licence": "Pexels Licence (free to use, no attribution required)",
-  "caption": "Dates in a bowl on a wooden board",
+  "caption": "Dried dates on a white surface",
   "stock": true,
-  "size": 205284
+  "size": 140661
  }
 }
