@@ -174,5 +174,102 @@
   "stock": true,
   "credit_required": false,
   "size": 167820
+ },
+ "castor": {
+  "file": "assets/img/products/castor.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=74759224",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "",
+  "author": "Adityamadhav83",
+  "caption": "Castor beans (Ricinus communis) collected from Bolarum Bazar",
+  "stock": true,
+  "credit_required": true
+ },
+ "onion-seed": {
+  "file": "assets/img/products/onion-seed.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=118857128",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "",
+  "author": "Hamza DK",
+  "caption": "Onion seed",
+  "stock": true,
+  "credit_required": true
+ },
+ "fenugreek": {
+  "file": "assets/img/products/fenugreek.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=42027801",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "",
+  "author": "Atudu",
+  "caption": "Fenugreek seeds(মেথি)",
+  "stock": true,
+  "credit_required": true
+ },
+ "radish-seed": {
+  "file": "assets/img/products/radish-seed.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/w/index.php?curid=76122410",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "",
+  "author": "Sanjay Acharya",
+  "caption": "White Radish Seeds",
+  "stock": true,
+  "credit_required": true
+ },
+ "arugula": {
+  "file": "assets/img/products/arugula.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Eruca_sativa.jpg",
+  "licence": "CC CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Whut",
+  "caption": "Eruca sativa",
+  "stock": true,
+  "credit_required": true
+ },
+ "jojoba": {
+  "file": "assets/img/products/jojoba.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Jojoba.jpg",
+  "licence": "CC CC BY 2.0",
+  "licence_url": "https://creativecommons.org/licenses/by/2.0",
+  "author": "Kenneth Bosma",
+  "caption": "Jojoba",
+  "stock": true,
+  "credit_required": true
+ },
+ "gum-arabic": {
+  "file": "assets/img/products/gum-arabic.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Gummi_arabicum_pieces_and_powder.jpg",
+  "licence": "CC CC BY-SA 3.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "author": "Simon A. Eugster",
+  "caption": "Gummi arabicum pieces and powder",
+  "stock": true,
+  "credit_required": true
+ },
+ "anise": {
+  "file": "assets/img/products/anise.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Anise_Seed.jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "OttawaAC",
+  "caption": "Anise Seed",
+  "stock": true,
+  "credit_required": true
+ },
+ "henna": {
+  "file": "assets/img/products/henna.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:Henna_(Lawsonia_inermis).jpg",
+  "licence": "CC BY-SA 3.0",
+  "author": "Mokkie",
+  "caption": "Henna (Lawsonia inermis)",
+  "stock": true,
+  "credit_required": true
  }
 }

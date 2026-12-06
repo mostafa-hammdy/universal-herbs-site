@@ -732,3 +732,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .card-media,.p-media,.hero-visual,.type-plate,.about-art--photo,.about-photo,.port-art,.lot-fig img{
   border-radius:8px;
 }
+.map-link{margin-top:22px}
+.map-link a{color:var(--green-800);font-size:14px;text-decoration:underline;text-underline-offset:3px}
+.map-embed{position:relative; display:block; aspect-ratio:4/3; margin-top:22px; border:1px solid var(--line-strong); border-radius:8px; overflow:hidden; background:var(--cream-2)}
+.map-embed img{display:block; width:100%; height:100%; object-fit:cover}
+.map-credit{position:absolute; inset-inline-end:6px; bottom:5px; font-size:9px; letter-spacing:.02em; color:#4a4a44; background:rgba(255,255,255,.78); padding:1px 5px; border-radius:2px}
+.form-note a{color:var(--green-800); text-decoration:underline; text-underline-offset:3px; font-weight:600}

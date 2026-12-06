@@ -762,7 +762,7 @@ def build_home(lang):
 </section>
 %(quote)s
 </main>
-%(footer)s""" % dict(h1=h1, lead=lead, ctas=ctas, meta=meta, bg=hero_bg(lang), art=hero_art(), tag=("<b>كركديه سائب</b> مُفرز وجاهز للتعبئة" if lang == "ar" else "<b>Bulk hibiscus</b> graded and ready for packing"),
+%(footer)s""" % dict(h1=h1, lead=lead, ctas=ctas, meta=meta, bg="", art=hero_art(), tag=("<b>كركديه سائب</b> مُفرز وجاهز للتعبئة" if lang == "ar" else "<b>Bulk hibiscus</b> graded and ready for packing"),
                      pre=("../" if lang == "en" else ""),
                      hero_alt=("كركديه مجفف سائب — دفعة جاهزة للفرز والتعبئة" if lang == "ar" else "Dried hibiscus in bulk, a graded lot ready for packing"),
                      trust_label="لماذا نحن" if lang == "ar" else "Why us", trust=trust_html,
@@ -1251,9 +1251,9 @@ def build_contact(lang):
     if lang == "ar":
         labels = dict(name="الاسم", company="الشركة", country="الدولة", product="المنتج", qty="الكمية التقريبية",
                       pack="التعبئة المطلوبة", port="ميناء الوصول", msg="رسالتك", send="إرسال الطلب",
-                      note="هذا نموذج تصميم — لم يُربط بعد بخدمة إرسال. عند التشغيل يصل الطلب إلى بريد المبيعات.",
+                      note="عند الإرسال يفتح النموذج تطبيق البريد لديك برسالة جاهزة إلى universalherbsadel@gmail.com تحمل هذه الحقول. إن لم يفتح، استخدم البريد أو واتساب المجاورين.",
                       reach="طرق التواصل", map="الموقع على الخريطة", form_h="نموذج الطلب", form_p="كل ما نحتاجه لنجهّز لك عرضاً هو هذه الحقول. الحقول المعلَّمة بـ * مطلوبة.",
-                      ph_map="خريطة مؤقتة — مدينة الفيوم")
+                      ph_map="موقع الشركة على الخريطة", map_link="افتح الموقع على خرائط جوجل")
         body = page_hero(lang, "Contact", "اطلب عرض سعر",
             "املأ الحقول وسنعود إليك بعرض مكتوب: المواصفات، التعبئة، السعر، ومدة التحضير.") + """
 <section class="section" id="form">
@@ -1262,7 +1262,7 @@ def build_contact(lang):
       <div class="eyebrow"><span dir="ltr">Enquiry</span></div>
       <h2>%(form_h)s</h2>
       <p class="muted">%(form_p)s</p>
-      <form class="qform" action="#" method="post" novalidate>
+      <form class="qform" action="mailto:universalherbsadel@gmail.com" method="post" enctype="text/plain" data-quote-form novalidate>
         <div class="field"><label for="f-name">%(name)s *</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
         <div class="field"><label for="f-company">%(company)s</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
         <div class="field"><label for="f-country">%(country)s *</label><input id="f-country" name="country" type="text" autocomplete="country-name" required></div>
@@ -1275,6 +1275,40 @@ def build_contact(lang):
         <div class="field wide"><button class="btn btn-green" type="submit">%(send)s</button>
           <p class="form-note">%(note)s</p></div>
       </form>
+<script>
+(function(){
+  var NL = String.fromCharCode(10);
+  var WA = 'https://wa.me/201001357319';
+  var MAIL = 'universalherbsadel@gmail.com';
+  var form = document.querySelector('[data-quote-form]');
+  if (!form) return;
+  var isAr = (document.documentElement.lang || '').indexOf('ar') === 0;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    var lines = [], product = '';
+    [].slice.call(form.querySelectorAll('input, select, textarea')).forEach(function(f){
+      if (!f.value) return;
+      var box = f.closest('.field'), lab = box && box.querySelector('label');
+      var name = lab ? lab.textContent.replace(/[* ]+$/, '').trim() : f.name;
+      if (f.name === 'product') { var o = f.options[f.selectedIndex]; product = o ? o.text.trim() : ''; }
+      lines.push(name + ': ' + f.value);
+    });
+    var subject = (isAr ? 'طلب عرض سعر' : 'Quote request') + (product ? ' - ' + product : '');
+    var intro = isAr ? 'طلب عرض سعر من موقع يونيفرسال هيربس' : 'Quote request from the Universal Herbs website';
+    var body = intro + NL + NL + lines.join(NL);
+    var mail = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    var wa = WA + '?text=' + encodeURIComponent(subject + NL + NL + body);
+    var note = form.querySelector('.form-note');
+    if (note) {
+      note.innerHTML = (isAr ? 'اختر طريقة الإرسال: ' : 'Choose how to send it: ')
+        + '<a class="send-wa" href="' + wa + '" target="_blank" rel="noopener">' + (isAr ? 'واتساب' : 'WhatsApp') + '</a>'
+        + ' &middot; <a class="send-mail" href="' + mail + '">' + (isAr ? 'البريد الإلكتروني' : 'email') + '</a>';
+    }
+    window.open(wa, '_blank', 'noopener');
+  });
+})();
+</script>
     </div>
     <aside class="contact-side">
       <h2>%(reach)s</h2>
@@ -1282,28 +1316,26 @@ def build_contact(lang):
         <li><span class="lab">%(addr)s</span><span>دائري الفيوم، محافظة الفيوم، مصر</span></li>
         <li><span class="lab">%(phone)s</span><a href="tel:+201001357319" dir="ltr">0100 135 7319</a></li>
         <li><span class="lab">%(email)s</span><a href="mailto:universalherbsadel@gmail.com" dir="ltr">universalherbsadel@gmail.com</a></li>
-        <li><span class="lab">%(wa)s</span><a href="https://wa.me/201001357319" target="_blank" rel="noopener">واتساب</a></li>
+        <li><span class="lab">%(wa)s</span><a href="https://wa.me/201001357319" target="_blank" rel="noopener" dir="ltr">0100 135 7319</a></li>
       </ul>
-      <div class="map-ph" id="map" role="img" aria-label="%(ph_map)s">
-        <svg viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1" opacity=".35">
-          <path d="M0 60h400M0 130h400M0 200h400M90 0v260M200 0v260M310 0v260"/></g>
-          <g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M200 100c-12 0-21 9-21 21 0 16 21 34 21 34s21-18 21-34c0-12-9-21-21-21Z"/><circle cx="200" cy="121" r="7"/></g>
-        </svg>
-        <span>%(ph_map)s</span>
-      </div>
+      <a class="map-embed" href="https://www.google.com/maps/search/?api=1&amp;query=Fayoum+Ring+Road,+Fayoum,+Egypt" target="_blank" rel="noopener">
+        <img src="%(pre)sassets/img/site/fayoum-map.jpg" alt="%(ph_map)s" width="900" height="900" loading="lazy" decoding="async">
+        <span class="map-credit">© OpenStreetMap contributors</span>
+      </a>
+      <p class="map-link"><a href="https://www.google.com/maps/search/?api=1&amp;query=Fayoum+Ring+Road,+Fayoum,+Egypt" target="_blank" rel="noopener">%(map_link)s</a></p>
     </aside>
   </div>
 </section>""" % dict(form_h=labels["form_h"], form_p=labels["form_p"], name=labels["name"], company=labels["company"],
                       country=labels["country"], product=labels["product"], other=("منتج آخر" ), qty=labels["qty"],
                       pack=labels["pack"], port=labels["port"], msg=labels["msg"], send=labels["send"], note=labels["note"],
                       opts=opts, reach=labels["reach"], addr="العنوان", phone=labels["name"] and "الهاتف", email="البريد",
-                      wa="واتساب", ph_map=labels["ph_map"])
+                      wa="واتساب", ph_map=labels["ph_map"], map_link=labels["map_link"], pre=("" if lang == "ar" else "../"))
         title = "اتصل بنا — يونيفرسال هيربس"
         desc = "اطلب عرض سعر: الاسم، الشركة، الدولة، المنتج، الكمية، التعبئة، وميناء الوصول."
     else:
         labels = dict(form_h="Enquiry form", form_p="These fields are all we need to prepare an offer. Fields marked * are required.",
-                      note="This is a design form — it is not yet connected to a sending service. When live, the enquiry goes to the sales inbox.",
-                      reach="How to reach us", ph_map="Placeholder map — Fayoum City")
+                      note="Sending opens your mail app with these fields ready in a message to universalherbsadel@gmail.com. If nothing opens, use the email or WhatsApp links beside the form.",
+                      reach="How to reach us", ph_map="Find us on the map", map_link="Open the location in Google Maps")
         body = page_hero(lang, "Contact", "Request a quote",
             "Fill in the fields and we come back with a written offer: specification, packing, price and preparation time.") + """
 <section class="section" id="form">
@@ -1312,7 +1344,7 @@ def build_contact(lang):
       <div class="eyebrow"><span>Enquiry</span></div>
       <h2>%(form_h)s</h2>
       <p class="muted">%(form_p)s</p>
-      <form class="qform" action="#" method="post" novalidate>
+      <form class="qform" action="mailto:universalherbsadel@gmail.com" method="post" enctype="text/plain" data-quote-form novalidate>
         <div class="field"><label for="f-name">Name *</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
         <div class="field"><label for="f-company">Company</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
         <div class="field"><label for="f-country">Country *</label><input id="f-country" name="country" type="text" autocomplete="country-name" required></div>
@@ -1325,6 +1357,40 @@ def build_contact(lang):
         <div class="field wide"><button class="btn btn-green" type="submit">Send enquiry</button>
           <p class="form-note">%(note)s</p></div>
       </form>
+<script>
+(function(){
+  var NL = String.fromCharCode(10);
+  var WA = 'https://wa.me/201001357319';
+  var MAIL = 'universalherbsadel@gmail.com';
+  var form = document.querySelector('[data-quote-form]');
+  if (!form) return;
+  var isAr = (document.documentElement.lang || '').indexOf('ar') === 0;
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    if (!form.checkValidity()) { form.reportValidity(); return; }
+    var lines = [], product = '';
+    [].slice.call(form.querySelectorAll('input, select, textarea')).forEach(function(f){
+      if (!f.value) return;
+      var box = f.closest('.field'), lab = box && box.querySelector('label');
+      var name = lab ? lab.textContent.replace(/[* ]+$/, '').trim() : f.name;
+      if (f.name === 'product') { var o = f.options[f.selectedIndex]; product = o ? o.text.trim() : ''; }
+      lines.push(name + ': ' + f.value);
+    });
+    var subject = (isAr ? 'طلب عرض سعر' : 'Quote request') + (product ? ' - ' + product : '');
+    var intro = isAr ? 'طلب عرض سعر من موقع يونيفرسال هيربس' : 'Quote request from the Universal Herbs website';
+    var body = intro + NL + NL + lines.join(NL);
+    var mail = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    var wa = WA + '?text=' + encodeURIComponent(subject + NL + NL + body);
+    var note = form.querySelector('.form-note');
+    if (note) {
+      note.innerHTML = (isAr ? 'اختر طريقة الإرسال: ' : 'Choose how to send it: ')
+        + '<a class="send-wa" href="' + wa + '" target="_blank" rel="noopener">' + (isAr ? 'واتساب' : 'WhatsApp') + '</a>'
+        + ' &middot; <a class="send-mail" href="' + mail + '">' + (isAr ? 'البريد الإلكتروني' : 'email') + '</a>';
+    }
+    window.open(wa, '_blank', 'noopener');
+  });
+})();
+</script>
     </div>
     <aside class="contact-side">
       <h2>%(reach)s</h2>
@@ -1334,16 +1400,14 @@ def build_contact(lang):
         <li><span class="lab">Email</span><a href="mailto:universalherbsadel@gmail.com">universalherbsadel@gmail.com</a></li>
         <li><span class="lab">WhatsApp</span><a href="https://wa.me/201001357319" target="_blank" rel="noopener">Message us on WhatsApp</a></li>
       </ul>
-      <div class="map-ph" id="map" role="img" aria-label="%(ph_map)s">
-        <svg viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1" opacity=".35">
-          <path d="M0 60h400M0 130h400M0 200h400M90 0v260M200 0v260M310 0v260"/></g>
-          <g fill="none" stroke="currentColor" stroke-width="1.4"><path d="M200 100c-12 0-21 9-21 21 0 16 21 34 21 34s21-18 21-34c0-12-9-21-21-21Z"/><circle cx="200" cy="121" r="7"/></g>
-        </svg>
-        <span>%(ph_map)s</span>
-      </div>
+      <a class="map-embed" href="https://www.google.com/maps/search/?api=1&amp;query=Fayoum+Ring+Road,+Fayoum,+Egypt" target="_blank" rel="noopener">
+        <img src="%(pre)sassets/img/site/fayoum-map.jpg" alt="%(ph_map)s" width="900" height="900" loading="lazy" decoding="async">
+        <span class="map-credit">© OpenStreetMap contributors</span>
+      </a>
+      <p class="map-link"><a href="https://www.google.com/maps/search/?api=1&amp;query=Fayoum+Ring+Road,+Fayoum,+Egypt" target="_blank" rel="noopener">%(map_link)s</a></p>
     </aside>
   </div>
-</section>""" % dict(form_h=labels["form_h"], form_p=labels["form_p"], note=labels["note"], opts=opts, reach=labels["reach"], ph_map=labels["ph_map"])
+</section>""" % dict(form_h=labels["form_h"], form_p=labels["form_p"], note=labels["note"], opts=opts, reach=labels["reach"], ph_map=labels["ph_map"], map_link=labels["map_link"], pre=("" if lang == "ar" else "../"))
         title = "Contact — Universal Herbs"
         desc = "Request a quote: name, company, country, product, quantity, packing and destination port."
     return simple_page(lang, "contact.html", title, desc, body)

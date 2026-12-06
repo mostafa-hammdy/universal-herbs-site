@@ -33,8 +33,7 @@ Bulk, unbranded material only. Crop it out or leave the photo out.
 
 ## Photography: what is on the site now
 
-Twenty of the 29 products carry a photograph; the other nine show the typographic panel
-(product name and botanical name on a cream plate, no drawing). Every photo drops out the same way: delete `assets/img/products/<id>.jpg` and rebuild.
+All 29 products carry a real photograph. There is no drawing or illustrated plate anywhere on the site. Every photo drops out the same way: delete `assets/img/products/<id>.jpg` and rebuild.
 
 **The client's own photos (3)** - keep these, do not replace with stock:
 
@@ -78,10 +77,43 @@ product page carries a one-line credit under the photo and the same details are 
 | `liquorice` | https://commons.wikimedia.org/wiki/File:Glycyrrhiza_glabra_(Pile_of_Spanish_wood_chips).jpg | Erin Silversmith | CC BY-SA 4.0 |
 | `frankincense` | https://commons.wikimedia.org/wiki/File:Frankincense.JPG | Gaius Cornelius | Public domain |
 
-**Still on the typographic panel (9)** - no free-licence photo has been verified as the right
-species and the right traded form yet: anise, fenugreek, castor seed, onion seed, radish seed,
-arugula, jojoba, gum arabic, henna. A wrong species is worse than no photo: Commons only offers
-star anise (Illicium verum) for anise, and a botanical drawing for jojoba.
+**Stock register (26 products)** - the other three carry the client's own photos, listed above. Every product on
+the site now has a real photograph. Details for each, including the source page, live in `build/photo-credits.json`.
+
+| Product id | Caption on the source | Author | Licence |
+|---|---|---|---|
+| `anise` | Anise Seed | OttawaAC | CC BY-SA 3.0 |
+| `arugula` | Eruca sativa | Whut | CC CC BY-SA 3.0 |
+| `basil` | Fresh basil leaves, close up |  | Pexels Licence (free to use, no attribution required) |
+| `caraway` | Caraway Seed | OttawaAC | CC BY-SA 3.0 |
+| `castor` | Castor beans (Ricinus communis) collected from B | Adityamadhav83 | CC BY-SA 4.0 |
+| `chamomile` | Dried chamomile flower heads on a beige surface |  | Pexels Licence (free to use, no attribution required) |
+| `chili` | Close-up of dried red chilli peppers |  | Pexels Licence (free to use, no attribution required) |
+| `coriander` | Coriander seeds on a dark surface |  | Pexels Licence (free to use, no attribution required) |
+| `cumin` | Close-up of cumin seeds |  | Pexels Licence (free to use, no attribution required) |
+| `dates` | Dried dates on a white surface |  | Pexels Licence (free to use, no attribution required) |
+| `dill` | Fresh dill herb foliage |  | Pexels Licence (free to use, no attribution required) |
+| `dry-bean` | Pile of dried white beans |  | Pexels Licence (free to use, no attribution required) |
+| `faba-bean` | Dried fava beans piled together |  | Pexels Licence (free to use, no attribution required) |
+| `fenugreek` | Fenugreek seeds(মেথি) | Atudu | CC BY-SA 4.0 |
+| `frankincense` | Frankincense | No machine-readable author provided. Gaius Cornelius assumed (based on copyright claims). | Public domain |
+| `gum-arabic` | Gummi arabicum pieces and powder | Simon A. Eugster | CC CC BY-SA 3.0 |
+| `henna` | Henna (Lawsonia inermis) | Mokkie | CC BY-SA 3.0 |
+| `jojoba` | Jojoba | Kenneth Bosma | CC CC BY 2.0 |
+| `liquorice` | Glycyrrhiza glabra (Pile of Spanish wood chips) | Erin Silversmith | CC BY-SA 4.0 |
+| `marjoram` | Dried marjoram herb in a spoon |  | Pexels Licence (free to use, no attribution required) |
+| `nigella` | Nigella sativa seeds on a spoon |  | Pexels Licence (free to use, no attribution required) |
+| `onion-seed` | Onion seed | Hamza DK | CC BY-SA 4.0 |
+| `parsley` | Fresh parsley leaves |  | Pexels Licence (free to use, no attribution required) |
+| `radish-seed` | White Radish Seeds | Sanjay Acharya | CC BY-SA 4.0 |
+| `sesame` | Heap of raw sesame seeds |  | Pexels Licence (free to use, no attribution required) |
+| `spearmint` | Spearmint leaves, close-up |  | Pexels Licence (free to use, no attribution required) |
+
+## Map
+
+The contact page shows a static map of Fayoum Ring Road built from OpenStreetMap tiles
+(`assets/img/site/fayoum-map.jpg`, © OpenStreetMap contributors, ODbL), linked to Google Maps
+for directions. No API key and no third-party embed, so nothing can go blank or be blocked.
 
 ## Logo
 
