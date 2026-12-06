@@ -635,7 +635,7 @@ def build_home(lang):
       <div class="hero-cta">%(ctas)s</div>
       <div class="hero-meta">%(meta)s</div>
     </div>
-    <div class="hero-visual">%(art)s<div class="hero-tag"><b>Placeholder</b> %(img)s</div></div>
+    <div class="hero-visual">%(art)s<div class="hero-tag">%(tag)s</div></div>
   </div>
 </section>
 
@@ -668,7 +668,7 @@ def build_home(lang):
 </section>
 %(quote)s
 </main>
-%(footer)s""" % dict(h1=h1, lead=lead, ctas=ctas, meta=meta, art=hero_art(), img=("صورة مؤقتة · مزارع الفيوم" if lang == "ar" else "Fayoum farms, Egypt"),
+%(footer)s""" % dict(h1=h1, lead=lead, ctas=ctas, meta=meta, art=hero_art(), tag=("<b>صورة مؤقتة</b> مزارع الفيوم" if lang == "ar" else "<b>Placeholder</b> Fayoum farms, Egypt"),
                      trust_label="لماذا نحن" if lang == "ar" else "Why us", trust=trust_html,
                      cat_h="محاصيلنا" if lang == "ar" else "What we supply", sec_lead=sec_lead, groups=groups,
                      all=t["all"], arrow=arrow(), fields=fields_art(), about_h=about_h, about_p=about_p,
