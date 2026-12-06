@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mostafa-hammdy.github.io/universal-herbs-site/sitemap.xml

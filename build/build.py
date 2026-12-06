@@ -301,9 +301,17 @@ def favicon_links(pre):
             links.append('<link rel="%s" href="%sassets/img/brand/%s">' % (rel, pre, n))
     return "".join(links)
 
-def head(lang, title, desc, path, extra=""):
+SITE_URL = "https://mostafa-hammdy.github.io/universal-herbs-site/"
+
+
+def head(lang, title, desc, path, extra="", og_image=""):
     pre = "../" if lang == "en" else ""
     t = T[lang]
+    ar_url, en_url = SITE_URL + path, SITE_URL + "en/" + path
+    canon = en_url if lang == "en" else ar_url
+    img = SITE_URL + (og_image or "assets/img/site/og.jpg")
+    dims = "" if og_image else '<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">\n'
+    site_name = "يونيفرسال هيربس للتصدير" if lang == "ar" else "Universal Herbs for Export"
     return """<!DOCTYPE html>
 <html lang="%(lang)s" dir="%(dir)s">
 <head>
@@ -311,25 +319,44 @@ def head(lang, title, desc, path, extra=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>%(title)s</title>
 <meta name="description" content="%(desc)s">
+<link rel="canonical" href="%(canon)s">
+<link rel="alternate" hreflang="ar" href="%(ar)s">
+<link rel="alternate" hreflang="en" href="%(en)s">
+<link rel="alternate" hreflang="x-default" href="%(ar)s">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="%(site_name)s">
+<meta property="og:locale" content="%(locale)s">
+<meta property="og:locale:alternate" content="%(alt_locale)s">
+<meta property="og:title" content="%(title)s">
+<meta property="og:description" content="%(desc)s">
+<meta property="og:url" content="%(canon)s">
+<meta property="og:image" content="%(img)s">
+%(dims)s<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="%(title)s">
+<meta name="twitter:description" content="%(desc)s">
+<meta name="twitter:image" content="%(img)s">
 <link rel="stylesheet" href="%(pre)sassets/css/site.css">
 %(fav)s
 </head>
 <body class="lang-%(lang)s" data-base="%(pre)s">
 <a class="skip" href="#main">%(skip)s</a>
-""" % dict(lang=lang, dir="rtl" if lang == "ar" else "ltr", title=esc(title), desc=esc(desc), pre=pre, skip=t["skip"],
-           fav=favicon_links(pre)) + extra
+""" % dict(lang=lang, dir="rtl" if lang == "ar" else "ltr", title=esc(title), desc=esc(desc), pre=pre,
+           skip=t["skip"], fav=favicon_links(pre), canon=canon, ar=ar_url, en=en_url, img=img, dims=dims,
+           site_name=site_name, locale="ar_EG" if lang == "ar" else "en_GB",
+           alt_locale="en_GB" if lang == "ar" else "ar_EG") + extra
 
 def header(lang, path):
     t = T[lang]
     pre = "../" if lang == "en" else ""
-    other = ("../" + path) if lang == "en" else ("en/" + path)
+    other = path if lang == "en" else ("en/" + path)   # the other language's twin
+    lp = ""                                           # page links stay in this language
     nav = "".join(
-        '<a href="%s%s"%s>%s</a>' % (pre, href, ' aria-current="page"' if href == path else "", label[0 if lang == "ar" else 1])
+        '<a href="%s%s"%s>%s</a>' % (lp, href, ' aria-current="page"' if href == path else "", label[0 if lang == "ar" else 1])
         for href, *label in NAV)
     return """
 <header class="site-header">
   <div class="wrap header-in">
-    <a class="brand" href="%(pre)sindex.html">
+    <a class="brand" href="index.html">
       %(mark)s
       <span class="brand-txt sr-only">
         <span class="brand-ar"%(ardir)s>%(brand)s</span>
@@ -341,12 +368,12 @@ def header(lang, path):
       <a href="%(self)s"%(ar_on)s lang="ar" hreflang="ar">AR</a>
       <a href="%(other)s"%(en_on)s lang="en" hreflang="en">EN</a>
     </div>
-    <a class="btn btn-green btn-header" href="%(pre)scontact.html">%(quote)s</a>
+    <a class="btn btn-green btn-header" href="contact.html">%(quote)s</a>
     <details class="mnav">
       <summary aria-label="%(menu)s"><svg width="20" height="20" aria-hidden="true"><use href="#i-menu"/></svg></summary>
       <nav aria-label="%(menu)s">
         %(mnav_links)s
-        <a class="mnav-quote" href="%(pre)scontact.html">%(quote)s</a>
+        <a class="mnav-quote" href="contact.html">%(quote)s</a>
       </nav>
     </details>
   </div>
@@ -356,7 +383,7 @@ def header(lang, path):
            self=("" if lang == "ar" else "../") + path, other=other,
            ar_on=' class="on" aria-current="page"' if lang == "ar" else "",
            en_on=' class="on" aria-current="page"' if lang == "en" else "", quote=t["quote"],
-           mnav_links="".join('<a href="%s%s"%s>%s</a>' % (pre, href, ' aria-current="page"' if href == path else "", label[0 if lang == "ar" else 1]) for href, *label in NAV + [("faq.html", "أسئلة شائعة", "FAQ"), ("contact.html", "اتصل بنا", "Contact")]))
+           mnav_links="".join('<a href="%s%s"%s>%s</a>' % (lp, href, ' aria-current="page"' if href == path else "", label[0 if lang == "ar" else 1]) for href, *label in NAV + [("faq.html", "أسئلة شائعة", "FAQ"), ("contact.html", "اتصل بنا", "Contact")]))
 
 SPRITE = """<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
 <symbol id="i-sprout" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21v-8"/><path d="M12 13c0-3.3-2.7-6-6-6 0 3.3 2.7 6 6 6Z"/><path d="M12 13c0-3.3 2.7-6 6-6 0 3.3-2.7 6-6 6Z"/></symbol>
@@ -411,7 +438,7 @@ def type_plate(p, lang):
 def about_photo(lang):
     pre = "../" if lang == "en" else ""
     alt = ("كركديه مجفف سائب في دفعة جاهزة للتصدير" if lang == "ar" else "Dried hibiscus in bulk, a lot ready for export")
-    return '<img class="about-photo" src="%sassets/img/site/hibiscus-export.jpg" alt="%s" decoding="async">'
+    return '<img class="about-photo" src="%sassets/img/site/hibiscus-export.jpg" alt="%s" loading="lazy" decoding="async">' % (pre, esc(alt))
 
 def card(p, lang):
     pre = "../" if lang == "en" else ""
@@ -420,7 +447,7 @@ def card(p, lang):
     sec_cls = " ar-name" if lang == "en" else ""
     return """
       <li class="card-item" data-section="%(section)s">
-        <a class="card" href="%(pre)sproduct-%(id)s.html" data-search="%(search)s">
+        <a class="card" href="product-%(id)s.html" data-search="%(search)s">
           <div class="card-media%(tint)s">
             %(plate)s
             <span class="badge">%(badge)s</span>%(phnote)s
@@ -446,8 +473,9 @@ def card(p, lang):
 def footer(lang, path):
     t = T[lang]
     pre = "../" if lang == "en" else ""
-    nav = "".join('<li><a href="%s%s">%s</a></li>' % (pre, h, l[0 if lang == "ar" else 1]) for h, *l in NAV)
-    secs = "".join('<li><a href="%sproducts.html#%s">%s</a></li>' % (pre, k, v[0 if lang == "ar" else 1]) for k, v in SECTIONS.items())
+    lp = ""
+    nav = "".join('<li><a href="%s%s">%s</a></li>' % (lp, h, l[0 if lang == "ar" else 1]) for h, *l in NAV)
+    secs = "".join('<li><a href="%sproducts.html#%s">%s</a></li>' % (lp, k, v[0 if lang == "ar" else 1]) for k, v in SECTIONS.items())
     return """
 <footer class="site-footer" id="contact">
   <div class="wrap">
@@ -462,7 +490,7 @@ def footer(lang, path):
         </div>
         <p>%(tagline)s</p>
       </div>
-      <div class="f-col"><h2 class="f-h">%(site)s</h2><ul>%(nav)s<li><a href="%(pre)scontact.html">%(contact_page)s</a></li></ul></div>
+      <div class="f-col"><h2 class="f-h">%(site)s</h2><ul>%(nav)s<li><a href="contact.html">%(contact_page)s</a></li></ul></div>
       <div class="f-col"><h2 class="f-h">%(sections)s</h2><ul>%(secs)s</ul></div>
       <div class="f-col"><h2 class="f-h">%(contact)s</h2><ul>
         <li>%(address)s</li>
@@ -489,7 +517,7 @@ def footer(lang, path):
                     else "Exporter of herbs, spices, gums and food crops from Fayoum City, Egypt. Established 2025."),
            site=t["site"], nav=nav, contact_page=("اتصل بنا" if lang == "ar" else "Contact"), sections=t["sections"], secs=secs,
            contact=t["contact"], address=t["address"], ph=t["ph"], whatsapp=t["whatsapp"], rights=t["rights"], note=t["footer_note"],
-           pre=pre, self_ar=("" if lang == "ar" else "../") + path, self_en=("en/" if lang == "ar" else "../") + path,
+           pre=pre, self_ar=("" if lang == "ar" else "../") + path, self_en=("en/" if lang == "ar" else "") + path,
            ar_on=' class="on" aria-current="page"' if lang == "ar" else "",
            en_on=' class="on" aria-current="page"' if lang == "en" else "")
 
@@ -856,8 +884,8 @@ def build_products(lang):
 def build_product(p, lang):
     t = T[lang]
     name = pname(p, lang)
-    crumb = ('<a href="%sindex.html">%s</a><span class="sep">/</span><a href="%sproducts.html">%s</a><span class="sep">/</span><span class="here">%s</span>'
-             % ("../" if lang == "en" else "", t["home"], "../" if lang == "en" else "", t["products"], esc(name)))
+    crumb = ('<a href="index.html">%s</a><span class="sep">/</span><a href="products.html">%s</a><span class="sep">/</span><span class="here">%s</span>'
+             % (t["home"], t["products"], esc(name)))
     if lang == "ar":
         tail = "تُفرز وتُعبأ بمواصفات مكتوبة لكل شحنة، والحد الأدنى للطلب حاوية 40 قدم كاملة."
         desc = "%s — %s. %s" % (name, part_of(p, lang), tail)
@@ -907,7 +935,8 @@ def build_product(p, lang):
     same = [x for x in DATA if x["section"] == p["section"] and x["id"] != p["id"]][:3]
     rel = "".join(card(x, lang) for x in same)
     doc = head(lang, ("%s — يونيفرسال هيربس" % name if lang == "ar" else "%s — Universal Herbs" % name),
-               desc, "product-%s.html" % p["id"], SPRITE)
+               desc, "product-%s.html" % p["id"], SPRITE,
+               og_image=("assets/img/products/%s" % photo_for(p["id"])) if photo_for(p["id"]) else "")
     doc += header(lang, "product-%s.html" % p["id"])
     doc += """
 <main id="main">
@@ -1474,7 +1503,25 @@ def main():
             with open(out(name), "w", encoding="utf-8") as f:
                 f.write(doc)
             pages.append(out(name))
-    print("wrote %d pages" % len(pages))
+
+    # robots.txt and sitemap.xml: every page, both languages, with hreflang pairs
+    names = ["index.html", "products.html", "why-fayoum.html", "quality.html", "export.html",
+             "about.html", "contact.html", "faq.html"] + ["product-%s.html" % p["id"] for p in DATA]
+    with open(os.path.join(ROOT, "robots.txt"), "w", encoding="utf-8") as f:
+        f.write("User-agent: *\nAllow: /\n\nSitemap: %ssitemap.xml\n" % SITE_URL)
+    rows = []
+    for n in names:
+        ar, en = SITE_URL + n, SITE_URL + "en/" + n
+        alts = ('<xhtml:link rel="alternate" hreflang="ar" href="%s"/>'
+                '<xhtml:link rel="alternate" hreflang="en" href="%s"/>'
+                '<xhtml:link rel="alternate" hreflang="x-default" href="%s"/>') % (ar, en, ar)
+        for loc in (ar, en):
+            rows.append("<url><loc>%s</loc>%s</url>" % (loc, alts))
+    with open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8") as f:
+        f.write('<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+                'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n%s\n</urlset>\n' % "\n".join(rows))
+    print("wrote %d pages, sitemap.xml (%d urls), robots.txt" % (len(pages), len(rows)))
 
 if __name__ == "__main__":
     main()
