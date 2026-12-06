@@ -676,6 +676,10 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
 .card-foot .part{display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden; min-width:0}
 .contact-list .ph-val{color:var(--muted); border-bottom-color:var(--line-strong); align-self:flex-start}
 .contact-list .ph-val i{color:var(--muted-2); border-color:var(--line-strong)}
+.contact-list a{align-self:flex-start; color:var(--ink); text-decoration:none; border-bottom:1px solid var(--line-strong); padding-bottom:2px; font-family:var(--font-latin); font-size:14px; letter-spacing:.02em; overflow-wrap:anywhere}
+.contact-list a:hover{color:var(--green-900); border-bottom-color:var(--green-900)}
+.f-col ul a{color:inherit; text-decoration:none; overflow-wrap:anywhere}
+.f-col ul a:hover{color:var(--cream)}
 @media (max-width:900px){ .card-media{aspect-ratio:4/3.4} }
 
 /* ---- real photographs ---- */

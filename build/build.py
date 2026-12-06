@@ -261,7 +261,7 @@ T = {
    container="حاوية 40 قدم كاملة", ports="بورسعيد · السفاجا · الإسكندرية",
    placeholder="بيانات مؤقتة", ph="مؤقت", img="صورة مؤقتة",
    footer_note="نموذج تصميم أولي — الصور والبيانات المؤقتة للعرض فقط",
-   site="الموقع", sections="الأقسام", contact="التواصل", address="مدينة الفيوم، الفيوم، مصر",
+   site="الموقع", sections="الأقسام", contact="التواصل", address="دائري الفيوم، محافظة الفيوم، مصر",
    phone="الهاتف", email="البريد", whatsapp="واتساب",
    rights="© 2026 يونيفرسال هيربس للتصدير · مدينة الفيوم، مصر",
  ),
@@ -274,7 +274,7 @@ T = {
    container="1 full 40ft container", ports="Port Said · Safaga · Alexandria",
    placeholder="Placeholder", ph="ph", img="Placeholder image",
    footer_note="First-look design mockup — placeholder imagery and data",
-   site="Site", sections="Sections", contact="Contact", address="Fayoum City, Fayoum, Egypt",
+   site="Site", sections="Sections", contact="Contact", address="Fayoum Ring Road, Fayoum Governorate, Egypt",
    phone="Phone", email="Email", whatsapp="WhatsApp",
    rights="© 2026 Universal Herbs for Export · Fayoum City, Egypt",
  ),
@@ -441,9 +441,9 @@ def footer(lang, path):
       <div class="f-col"><h2 class="f-h">%(sections)s</h2><ul>%(secs)s</ul></div>
       <div class="f-col"><h2 class="f-h">%(contact)s</h2><ul>
         <li>%(address)s</li>
-        <li><span class="ph-val"><i>%(ph)s</i> <span dir="ltr">+20 __ ____ ____</span></span></li>
-        <li><span class="ph-val"><i>%(ph)s</i> <span dir="ltr">sales@&mdash;&mdash;&mdash;</span></span></li>
-        <li><span class="ph-val"><i>%(ph)s</i> <span dir="ltr">WhatsApp</span></span></li>
+        <li><a href="tel:+201001357319" dir="ltr">0100 135 7319</a></li>
+        <li><a href="mailto:universalherbsadel@gmail.com" dir="ltr">universalherbsadel@gmail.com</a></li>
+        <li><a href="https://wa.me/201001357319" target="_blank" rel="noopener">%(whatsapp)s</a></li>
       </ul></div>
     </div>
     <div class="footer-bottom">
@@ -463,7 +463,7 @@ def footer(lang, path):
            tagline=("شركة تصدير أعشاب وتوابل وصموغ وبقوليات من مدينة الفيوم، مصر. تأسست 2025." if lang == "ar"
                     else "Exporter of herbs, spices, gums and food crops from Fayoum City, Egypt. Established 2025."),
            site=t["site"], nav=nav, contact_page=("اتصل بنا" if lang == "ar" else "Contact"), sections=t["sections"], secs=secs,
-           contact=t["contact"], address=t["address"], ph=t["ph"], rights=t["rights"], note=t["footer_note"],
+           contact=t["contact"], address=t["address"], ph=t["ph"], whatsapp=t["whatsapp"], rights=t["rights"], note=t["footer_note"],
            pre=pre, self_ar=("" if lang == "ar" else "../") + path, self_en=("en/" if lang == "ar" else "../") + path,
            ar_on=' class="on" aria-current="page"' if lang == "ar" else "",
            en_on=' class="on" aria-current="page"' if lang == "en" else "")
@@ -499,7 +499,7 @@ def quote_band(lang):
     <p>%(p)s</p>
     <div class="row">
       <a class="btn btn-primary" href="contact.html">%(btn)s %(arrow)s</a>
-      <a class="btn btn-ghost" href="contact.html#map">%(wa)s</a>
+      <a class="btn btn-ghost" href="https://wa.me/201001357319" target="_blank" rel="noopener">%(wa)s</a>
     </div>
     <div class="fine">%(fine)s</div>
   </div>
@@ -1182,10 +1182,10 @@ def build_contact(lang):
     <aside class="contact-side">
       <h2>%(reach)s</h2>
       <ul class="contact-list">
-        <li><span class="lab">%(addr)s</span><span>مدينة الفيوم، الفيوم، مصر</span></li>
-        <li><span class="lab">%(phone)s</span><span class="ph-val"><i>مؤقت</i> <span dir="ltr">+20 __ ____ ____</span></span></li>
-        <li><span class="lab">%(email)s</span><span class="ph-val"><i>مؤقت</i> <span dir="ltr">sales@&mdash;&mdash;&mdash;</span></span></li>
-        <li><span class="lab">%(wa)s</span><span class="ph-val"><i>مؤقت</i> <span dir="ltr">WhatsApp</span></span></li>
+        <li><span class="lab">%(addr)s</span><span>دائري الفيوم، محافظة الفيوم، مصر</span></li>
+        <li><span class="lab">%(phone)s</span><a href="tel:+201001357319" dir="ltr">0100 135 7319</a></li>
+        <li><span class="lab">%(email)s</span><a href="mailto:universalherbsadel@gmail.com" dir="ltr">universalherbsadel@gmail.com</a></li>
+        <li><span class="lab">%(wa)s</span><a href="https://wa.me/201001357319" target="_blank" rel="noopener">واتساب</a></li>
       </ul>
       <div class="map-ph" id="map" role="img" aria-label="%(ph_map)s">
         <svg viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1" opacity=".35">
@@ -1232,10 +1232,10 @@ def build_contact(lang):
     <aside class="contact-side">
       <h2>%(reach)s</h2>
       <ul class="contact-list">
-        <li><span class="lab">Address</span><span>Fayoum City, Fayoum, Egypt</span></li>
-        <li><span class="lab">Phone</span><span class="ph-val"><i>ph</i> +20 __ ____ ____</span></li>
-        <li><span class="lab">Email</span><span class="ph-val"><i>ph</i> sales@&mdash;&mdash;&mdash;</span></li>
-        <li><span class="lab">WhatsApp</span><span class="ph-val"><i>ph</i> WhatsApp</span></li>
+        <li><span class="lab">Address</span><span>Fayoum Ring Road, Fayoum Governorate, Egypt</span></li>
+        <li><span class="lab">Phone</span><a href="tel:+201001357319">0100 135 7319</a></li>
+        <li><span class="lab">Email</span><a href="mailto:universalherbsadel@gmail.com">universalherbsadel@gmail.com</a></li>
+        <li><span class="lab">WhatsApp</span><a href="https://wa.me/201001357319" target="_blank" rel="noopener">Message us on WhatsApp</a></li>
       </ul>
       <div class="map-ph" id="map" role="img" aria-label="%(ph_map)s">
         <svg viewBox="0 0 400 260" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1" opacity=".35">
