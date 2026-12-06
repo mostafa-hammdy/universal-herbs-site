@@ -726,3 +726,9 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,s
   color:var(--muted,#6b6a5e);text-align:start}
 .p-fig{margin:0}
 .p-fig .photo-credit{margin-top:9px}
+
+/* soft 8px corners on every image panel - catalogue cards, product photo,
+   typographic panels, hero and about imagery, so nothing is a hard rectangle */
+.card-media,.p-media,.hero-visual,.type-plate,.about-art--photo,.about-photo,.port-art,.lot-fig img{
+  border-radius:8px;
+}
