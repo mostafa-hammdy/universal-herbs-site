@@ -1,0 +1,142 @@
+{
+ "basil": {
+  "file": "assets/img/products/basil.jpg",
+  "source": "Pexels",
+  "photo_id": "2575372",
+  "page": "https://www.pexels.com/photo/basil-leaves-in-bowl-2575372/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Basil leaves in a bowl",
+  "stock": true,
+  "size": 274022
+ },
+ "spearmint": {
+  "file": "assets/img/products/spearmint.jpg",
+  "source": "Pexels",
+  "photo_id": "12109741",
+  "page": "https://www.pexels.com/photo/spearmint-in-close-up-photography-12109741/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Spearmint leaves, close-up",
+  "stock": true,
+  "size": 128003
+ },
+ "marjoram": {
+  "file": "assets/img/products/marjoram.jpg",
+  "source": "Pexels",
+  "photo_id": "35809382",
+  "page": "https://www.pexels.com/photo/close-up-of-marjoram-herb-in-teaspoon-35809382/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Dried marjoram herb in a spoon",
+  "stock": true,
+  "size": 151844
+ },
+ "parsley": {
+  "file": "assets/img/products/parsley.jpg",
+  "source": "Pexels",
+  "photo_id": "38571488",
+  "page": "https://www.pexels.com/photo/fresh-green-parsley-leaves-in-abundance-38571488/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Fresh parsley leaves",
+  "stock": true,
+  "size": 262520
+ },
+ "dill": {
+  "file": "assets/img/products/dill.jpg",
+  "source": "Pexels",
+  "photo_id": "31508565",
+  "page": "https://www.pexels.com/photo/close-up-of-fresh-green-dill-herb-foliage-31508565/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Fresh dill herb foliage",
+  "stock": true,
+  "size": 291572
+ },
+ "chamomile": {
+  "file": "assets/img/products/chamomile.jpg",
+  "source": "Pexels",
+  "photo_id": "6774540",
+  "page": "https://www.pexels.com/photo/delicate-chamomile-flower-heads-placed-on-beige-surface-6774540/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Dried chamomile flower heads on a beige surface",
+  "stock": true,
+  "size": 55758
+ },
+ "cumin": {
+  "file": "assets/img/products/cumin.jpg",
+  "source": "Pexels",
+  "photo_id": "40347172",
+  "page": "https://www.pexels.com/photo/close-up-of-cumin-seeds-essential-indian-spice-40347172/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Close-up of cumin seeds",
+  "stock": true,
+  "size": 429578
+ },
+ "nigella": {
+  "file": "assets/img/products/nigella.jpg",
+  "source": "Pexels",
+  "photo_id": "35809380",
+  "page": "https://www.pexels.com/photo/close-up-of-nigella-sativa-seeds-on-spoon-35809380/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Nigella sativa seeds on a spoon",
+  "stock": true,
+  "size": 151344
+ },
+ "coriander": {
+  "file": "assets/img/products/coriander.jpg",
+  "source": "Pexels",
+  "photo_id": "14430641",
+  "page": "https://www.pexels.com/photo/coriander-seeds-on-black-surface-14430641/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Coriander seeds on a dark surface",
+  "stock": true,
+  "size": 439732
+ },
+ "chili": {
+  "file": "assets/img/products/chili.jpg",
+  "source": "Pexels",
+  "photo_id": "33440712",
+  "page": "https://www.pexels.com/photo/red-chili-pepper-and-powder-in-marble-bowl-33440712/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Red chilli pepper and crushed chilli powder in a marble bowl",
+  "stock": true,
+  "size": 42154
+ },
+ "faba-bean": {
+  "file": "assets/img/products/faba-bean.jpg",
+  "source": "Pexels",
+  "photo_id": "30688215",
+  "page": "https://www.pexels.com/photo/close-up-of-fava-beans-piled-together-30688215/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Dried fava beans piled together",
+  "stock": true,
+  "size": 125258
+ },
+ "dry-bean": {
+  "file": "assets/img/products/dry-bean.jpg",
+  "source": "Pexels",
+  "photo_id": "273838",
+  "page": "https://www.pexels.com/photo/273838/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Pile of dried white beans",
+  "stock": true,
+  "size": 238172
+ },
+ "sesame": {
+  "file": "assets/img/products/sesame.jpg",
+  "source": "Pexels",
+  "photo_id": "41270637",
+  "page": "https://www.pexels.com/photo/close-up-of-heap-of-raw-sesame-seeds-41270637/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Heap of raw sesame seeds",
+  "stock": true,
+  "size": 184464
+ },
+ "dates": {
+  "file": "assets/img/products/dates.jpg",
+  "source": "Pexels",
+  "photo_id": "4499229",
+  "page": "https://www.pexels.com/photo/a-dates-on-ceramic-bowl-4499229/",
+  "licence": "Pexels Licence (free to use, no attribution required)",
+  "caption": "Dates in a bowl on a wooden board",
+  "stock": true,
+  "size": 205284
+ }
+}

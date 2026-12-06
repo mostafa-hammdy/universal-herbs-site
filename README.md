@@ -26,10 +26,54 @@ Accepted: .jpg .jpeg .png .webp. Any size; CSS crops to the same frame everywher
 Remove the file and the botanical plate comes back.
 
 Full-bleed site photos live in `assets/img/site/` and are wired by name in `build/build.py`:
-`hibiscus-export.jpg` (export page band), `lot-detail.jpg` (quality page).
+`hibiscus-export.jpg` (export page band). The quality page band was removed at the client's request.
 
 **Rule that stays:** no carton, sack or crate carrying another company's brand may appear.
 Bulk, unbranded material only. Crop it out or leave the photo out.
+
+## Photography: what is on the site now
+
+Seventeen of the 29 products carry a photograph; the other twelve still show the botanical
+plate. Every photo drops out the same way: delete `assets/img/products/<id>.jpg` and rebuild.
+
+**The client's own photos (3)** - keep these, do not replace with stock:
+
+| Product | File | Note |
+|---|---|---|
+| `hibiscus` | `hibiscus.jpg` | Client's own lot photo (bulk hibiscus) |
+| `lemongrass` | `lemongrass.jpg` | Client's own product photo (glass bowl) |
+| `fennel` | `fennel.jpg` | Client's own product photo (terracotta bowl) |
+
+**Free-licence stock (14)** - temporary, to be replaced with the client's own shots before the
+site goes on a real domain. All from Pexels under the Pexels Licence (free for commercial use,
+no attribution required, image may not be sold unaltered or used to imply endorsement).
+Each one was chosen because its own caption names the plant and the subject was checked
+against the botanical name on that product page.
+
+| Product id | Caption on the source page | Source page |
+|---|---|---|
+| `basil` | Basil leaves in a bowl | https://www.pexels.com/photo/basil-leaves-in-bowl-2575372/ |
+| `spearmint` | Spearmint leaves, close-up | https://www.pexels.com/photo/spearmint-in-close-up-photography-12109741/ |
+| `marjoram` | Dried marjoram herb in a spoon | https://www.pexels.com/photo/close-up-of-marjoram-herb-in-teaspoon-35809382/ |
+| `parsley` | Fresh parsley leaves | https://www.pexels.com/photo/fresh-green-parsley-leaves-in-abundance-38571488/ |
+| `dill` | Fresh dill herb foliage | https://www.pexels.com/photo/close-up-of-fresh-green-dill-herb-foliage-31508565/ |
+| `chamomile` | Dried chamomile flower heads on a beige surface | https://www.pexels.com/photo/delicate-chamomile-flower-heads-placed-on-beige-surface-6774540/ |
+| `cumin` | Close-up of cumin seeds | https://www.pexels.com/photo/close-up-of-cumin-seeds-essential-indian-spice-40347172/ |
+| `nigella` | Nigella sativa seeds on a spoon | https://www.pexels.com/photo/close-up-of-nigella-sativa-seeds-on-spoon-35809380/ |
+| `coriander` | Coriander seeds on a dark surface | https://www.pexels.com/photo/coriander-seeds-on-black-surface-14430641/ |
+| `chili` | Red chilli pepper and crushed chilli powder in a marble bowl | https://www.pexels.com/photo/red-chili-pepper-and-powder-in-marble-bowl-33440712/ |
+| `faba-bean` | Dried fava beans piled together | https://www.pexels.com/photo/close-up-of-fava-beans-piled-together-30688215/ |
+| `dry-bean` | Pile of dried white beans | https://www.pexels.com/photo/273838/ |
+| `sesame` | Heap of raw sesame seeds | https://www.pexels.com/photo/close-up-of-heap-of-raw-sesame-seeds-41270637/ |
+| `dates` | Dates in a bowl on a wooden board | https://www.pexels.com/photo/a-dates-on-ceramic-bowl-4499229/ |
+
+Machine-readable copy of the same list, with photo ids: `build/photo-credits.json`.
+
+**Left as line art (12)** - no free-licence photo could be verified as the right species or the
+right traded form, so the plate stays: arugula, liquorice root, caraway, anise, fenugreek,
+castor seed, onion seed, radish seed, jojoba, frankincense, gum arabic, henna.
+Frankincense and gum arabic were searched specifically; the only resin photos available either
+carried a visible brand mark or could not be tied to the species.
 
 ## Logo
 
