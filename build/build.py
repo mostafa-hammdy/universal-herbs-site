@@ -446,7 +446,7 @@ def fayoum_photo(lang):
     alt = ("حصاد القمح في الفيوم" if lang == "ar" else "Wheat harvest in Fayoum")
     c = CREDITS.get("fayoum-fields") or {}
     img = '<img class="about-photo" src="%sassets/img/site/fayoum-fields.jpg" alt="%s" loading="lazy" decoding="async">' % (pre, esc(alt))
-    credit = '<p class="photo-credit" dir="ltr">%s: %s, %s, via %s</p>' % (
+    credit = '<figcaption class="photo-credit" dir="ltr">%s: %s, %s, via %s</figcaption>' % (
         "الصورة" if lang == "ar" else "Photo", esc(c.get("author", "")), esc(c.get("licence", "")), esc(c.get("source", "")))
     return img, credit
 
@@ -1080,8 +1080,7 @@ def build_why(lang):
         <p>الفيوم ليست واحة رملية؛ هي منخفض زراعي واسع تحيط به الصحراء من كل الجهات، يدخله بحر يوسف من النيل ويمر ببحيرة قارون. هذا الموقع يعطيها شيئاً لا يوجد في الساحل: شمس قوية، هواء جاف، وتربة مستقرة.</p>
         <p>للمحاصيل الطبية والعطرية هذه الظروف مهمة قبل الزراعة نفسها: النبات الذي يُحصَد في جو جاف يصل إلى المجفف أسرع، ويحتفظ باللون والزيت العطري أكثر مما لو قُطع في رطوبة عالية.</p>
       </div>
-      <div class="about-art tall about-art--photo">%(fields)s</div>
-      %(fields_credit)s
+      <figure class="art-cell"><div class="about-art tall about-art--photo">%(fields)s</div>%(fields_credit)s</figure>
     </div>
     <div class="cards3">%(cards)s</div>
     <div class="note-box wide"><b>ما لا يُزرع في الفيوم</b>
@@ -1108,8 +1107,7 @@ def build_why(lang):
         <p>Fayoum is not a sand oasis. It is a wide agricultural basin with desert on every side, fed from the Nile through the Bahr Yusuf canal and draining into Lake Qarun. That position gives it what the coast does not: strong sun, dry air and steady soil.</p>
         <p>For medicinal and aromatic crops those conditions matter before the farming even starts. A plant cut in dry weather reaches the drier sooner and holds its colour and volatile oil better than one cut in humid air.</p>
       </div>
-      <div class="about-art tall about-art--photo">%(fields)s</div>
-      %(fields_credit)s
+      <figure class="art-cell"><div class="about-art tall about-art--photo">%(fields)s</div>%(fields_credit)s</figure>
     </div>
     <div class="cards3">%(cards)s</div>
     <div class="note-box wide"><b>What Fayoum does not grow</b>

@@ -311,6 +311,9 @@ ul{margin:0; padding:0; list-style:none}
 /* ---------- about / origin ---------- */
 .about{background:var(--cream-2); border-block:1px solid var(--line)}
 .about-in{display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center}
+.art-cell{margin:0; display:flex; flex-direction:column; gap:9px; min-width:0}
+.art-cell .about-art.tall{order:0; width:100%}
+.art-cell .photo-credit{margin:0}
 .about-art{
   position:relative; border-radius:var(--radius); overflow:hidden;
   aspect-ratio:5/4; border:1px solid var(--line-strong);
@@ -522,6 +525,8 @@ ul{margin:0; padding:0; list-style:none}
   .group-head h3{font-size:15px}
   .about-in{grid-template-columns:1fr; gap:32px}
   .about-art{aspect-ratio:4/3; order:2}
+  .split > .art-cell{order:2}
+  .art-cell .about-art.tall{order:0}
   .about h2{font-size:24px; max-width:100%}
   .about p{font-size:15px}
   .quote-in{padding-block:54px}
