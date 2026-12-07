@@ -30,6 +30,7 @@ Remove the file and the botanical plate comes back.
 
 Site photos live in `assets/img/site/` and are wired by name in `build/build.py`:
 `hero-fennel.jpg` (home hero, framed panel), `hibiscus-export.jpg` (home/about band),
+`fayoum-fields.jpg` (why-Fayoum panel, CC BY-SA 4.0 with a credit line under it),
 `fayoum-map.jpg` (contact map) and `og.jpg` (social share image, 1200x630).
 The hero photograph is the client's own fennel-in-a-bowl shot, cropped from `products/fennel.jpg`.
 The quality page band was removed at the client's request.

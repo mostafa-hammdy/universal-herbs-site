@@ -440,6 +440,17 @@ def about_photo(lang):
     alt = ("كركديه مجفف سائب في دفعة جاهزة للتصدير" if lang == "ar" else "Dried hibiscus in bulk, a lot ready for export")
     return '<img class="about-photo" src="%sassets/img/site/hibiscus-export.jpg" alt="%s" loading="lazy" decoding="async">' % (pre, esc(alt))
 
+def fayoum_photo(lang):
+    """Why-Fayoum panel: a real photograph of farming in Fayoum, with its CC credit."""
+    pre = "../" if lang == "en" else ""
+    alt = ("حصاد القمح في الفيوم" if lang == "ar" else "Wheat harvest in Fayoum")
+    c = CREDITS.get("fayoum-fields") or {}
+    img = '<img class="about-photo" src="%sassets/img/site/fayoum-fields.jpg" alt="%s" loading="lazy" decoding="async">' % (pre, esc(alt))
+    credit = '<p class="photo-credit" dir="ltr">%s: %s, %s, via %s</p>' % (
+        "الصورة" if lang == "ar" else "Photo", esc(c.get("author", "")), esc(c.get("licence", "")), esc(c.get("source", "")))
+    return img, credit
+
+
 def card(p, lang):
     pre = "../" if lang == "en" else ""
     t = T[lang]
@@ -1069,14 +1080,15 @@ def build_why(lang):
         <p>الفيوم ليست واحة رملية؛ هي منخفض زراعي واسع تحيط به الصحراء من كل الجهات، يدخله بحر يوسف من النيل ويمر ببحيرة قارون. هذا الموقع يعطيها شيئاً لا يوجد في الساحل: شمس قوية، هواء جاف، وتربة مستقرة.</p>
         <p>للمحاصيل الطبية والعطرية هذه الظروف مهمة قبل الزراعة نفسها: النبات الذي يُحصَد في جو جاف يصل إلى المجفف أسرع، ويحتفظ باللون والزيت العطري أكثر مما لو قُطع في رطوبة عالية.</p>
       </div>
-      <div class="about-art tall">%(fields)s<div class="ph-note">Placeholder &middot; Fayoum fields</div></div>
+      <div class="about-art tall about-art--photo">%(fields)s</div>
+      %(fields_credit)s
     </div>
     <div class="cards3">%(cards)s</div>
     <div class="note-box wide"><b>ما لا يُزرع في الفيوم</b>
       <p>الكركديه محصول أسوان والصعيد والسودان، والصموغ والراتنجات تأتي من السودان والصومال وعُمان واليمن، والجوجوبا محصول زيتي صناعي. لا نضع عليها اسم الفيوم، بل نكتب المصدر على كل صفحة منتج.</p></div>
     <p class="more"><a class="btn btn-outline" href="products.html">الكتالوج كامل</a> <a class="btn btn-link" href="quality.html">كيف نتابع الجودة %(arrow)s</a></p>
   </div>
-</section>""" % dict(fields=fields_art(),
+</section>""" % dict(fields=fayoum_photo(lang)[0], fields_credit=fayoum_photo(lang)[1],
                       cards="".join('<div class="mini-card"><h3>%s</h3><p>%s</p></div>' % c for c in cards),
                       arrow=arrow())
         title = "لماذا الفيوم — يونيفرسال هيربس"
@@ -1096,14 +1108,15 @@ def build_why(lang):
         <p>Fayoum is not a sand oasis. It is a wide agricultural basin with desert on every side, fed from the Nile through the Bahr Yusuf canal and draining into Lake Qarun. That position gives it what the coast does not: strong sun, dry air and steady soil.</p>
         <p>For medicinal and aromatic crops those conditions matter before the farming even starts. A plant cut in dry weather reaches the drier sooner and holds its colour and volatile oil better than one cut in humid air.</p>
       </div>
-      <div class="about-art tall">%(fields)s<div class="ph-note">Placeholder &middot; Fayoum fields</div></div>
+      <div class="about-art tall about-art--photo">%(fields)s</div>
+      %(fields_credit)s
     </div>
     <div class="cards3">%(cards)s</div>
     <div class="note-box wide"><b>What Fayoum does not grow</b>
       <p>Hibiscus belongs to Aswan, Upper Egypt and Sudan. The gums and resins come from Sudan, Somalia, Oman and Yemen, and jojoba is an industrial oilseed. We do not put the Fayoum name on them; the source is written on every product page.</p></div>
     <p class="more"><a class="btn btn-outline" href="products.html">See the catalogue</a> <a class="btn btn-link" href="quality.html">How we follow quality %(arrow)s</a></p>
   </div>
-</section>""" % dict(fields=fields_art(),
+</section>""" % dict(fields=fayoum_photo(lang)[0], fields_credit=fayoum_photo(lang)[1],
                       cards="".join('<div class="mini-card"><h3>%s</h3><p>%s</p></div>' % c for c in cards),
                       arrow=arrow())
         title = "Why Fayoum — Universal Herbs"

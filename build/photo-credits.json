@@ -272,5 +272,17 @@
   "caption": "Henna for hair - green henna powder (Lawsonia inermis)",
   "stock": true,
   "credit_required": false
+ },
+ "fayoum-fields": {
+  "file": "assets/img/site/fayoum-fields.jpg",
+  "source": "Wikimedia Commons",
+  "page": "https://commons.wikimedia.org/wiki/File:%D8%AD%D8%B5%D8%A7%D8%AF_%D8%A7%D9%84%D9%82%D9%85%D8%AD_%D8%A8%D8%A7%D9%84%D9%81%D9%8A%D9%88%D9%85_124.jpg",
+  "licence": "CC BY-SA 4.0",
+  "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "author": "Mohamed shokry algarnosy",
+  "caption": "Wheat harvest in Fayoum (حصاد القمح بالفيوم)",
+  "stock": true,
+  "credit_required": true,
+  "site": true
  }
 }
