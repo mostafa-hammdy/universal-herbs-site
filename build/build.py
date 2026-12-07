@@ -687,9 +687,7 @@ def build_home(lang):
     pre = "../" if lang == "en" else ""
     if lang == "ar":
         h1 = "أعشاب وتوابل وبقوليات من <em>الفيوم</em>"
-        lead = ("ريحان، نعناع، بردقوش، بابونج وبقدونس من مزارعنا وشبكة مزارعي الفيوم؛ وكركديه من أسوان والسودان؛ "
-                "وكمون وكزبرة وشمر وينسون؛ وصموغ وراتنجات وحنة. فرز وتجفيف وتعبئة، وشحن بالحاوية الكاملة من ثلاثة موانئ مصرية. "
-                "أرسل المنتج والكمية وميناء الوصول، ونرسل لك عرض سعر مكتوب.")
+        lead = ("أعشاب وتوابل وصموغ من الفيوم، تُفرز وتُعبأ عندنا، وتُشحن بالحاوية الكاملة.")
         ctas = ('<a class="btn btn-primary" href="contact.html">اطلب عرض سعر %s</a>'
                 '<a class="btn btn-ghost" href="products.html">تصفح الكتالوج</a>') % arrow()
         meta = "<span>الفيوم، مصر</span><i></i><span>تصدير إلى المغرب والسعودية</span><i></i><span>الحد الأدنى: حاوية 40 قدم</span>"
@@ -698,7 +696,9 @@ def build_home(lang):
                  ("i-box", "حاوية 40 قدم", "الحد الأدنى للطلب"),
                  ("i-ship", "ثلاثة موانئ", "بورسعيد · السفاجا · الإسكندرية"),
                  ("i-globe", "المغرب والسعودية", "ومفتوحون لكل الدول")]
-        sec_lead = "تسعة وعشرون صنفاً في خمسة أقسام. كل صنف مكتوب عليه الجزء المتداول ومصدره، والمواصفات تُرسل مع عرض السعر."
+        sec_lead = ("ريحان ونعناع وبردقوش وبابونج وبقدونس وشمر من مزارعنا وشبكة مزارعي الفيوم، وكركديه من أسوان والسودان، "
+                    "وكمون وكزبرة وينسون، وصموغ وراتنجات وحنة. تسعة وعشرون صنفاً في خمسة أقسام، كل صنف مكتوب عليه الجزء "
+                    "المتداول ومصدره، والمواصفات تُرسل مع عرض السعر.")
         about_h = "الفيوم: أرض زراعية، ومزارعون نعرفهم بالاسم"
         about_p = ("يونيفرسال هيربس للتصدير شركة مقرها مدينة الفيوم، تأسست في 2025، تعمل على محصولات مزارعها الخاصة "
                    "وشبكة من المزارعين المحليين. والكركديه والصموغ والراتنجات ليست محصول الفيوم: نأتي بها من مصادر "
@@ -709,10 +709,7 @@ def build_home(lang):
         about_btn, qual_btn = "عن الشركة", "الجودة والتتبع"
     else:
         h1 = "Herbs, spices and pulses from <em>Fayoum</em>"
-        lead = ("Basil, spearmint, marjoram, chamomile and parsley from our own farms and grower network in Fayoum; "
-                "hibiscus from Aswan and Sudan; cumin, coriander, fennel and anise; gums, resins and henna. Dried, "
-                "graded and packed, shipped by the full container from three Egyptian ports. Send the product, the "
-                "quantity and your destination port, and we reply with a written quotation.")
+        lead = ("Herbs, spices and gums from Fayoum, graded and packed here, shipped by the full container.")
         ctas = ('<a class="btn btn-primary" href="contact.html">Request a quote %s</a>'
                 '<a class="btn btn-ghost" href="products.html">See the catalogue</a>') % arrow()
         meta = "<span>Fayoum, Egypt</span><i></i><span>Exporting to Morocco &amp; Saudi Arabia</span><i></i><span>Minimum order: 1 &times; 40ft container</span>"
@@ -721,7 +718,9 @@ def build_home(lang):
                  ("i-box", "1 &times; 40ft container", "Minimum order"),
                  ("i-ship", "Three ports", "Port Said · Safaga · Alexandria"),
                  ("i-globe", "Morocco &amp; Saudi Arabia", "Open to buyers in every country")]
-        sec_lead = "Twenty-nine products in five sections. Each one carries its part traded and where it comes from; the specification travels with the quotation."
+        sec_lead = ("Basil, spearmint, marjoram, chamomile, parsley and fennel from our own farms and grower network; hibiscus "
+                    "from Aswan and Sudan; cumin, coriander and anise; gums, resins and henna. Twenty-nine products in five "
+                    "sections, each one stating its part traded and its origin, the specification travelling with the quotation.")
         about_h = "Fayoum: farmland, and growers we know by name"
         about_p = ("Universal Herbs for Export is based in Fayoum City, established in 2025, working the crops of our own "
                    "farms and of a network of local growers. The hibiscus, the gums and the resins are not Fayoum crops: "
@@ -757,7 +756,7 @@ def build_home(lang):
       <div class="hero-cta">%(ctas)s</div>
       <div class="hero-meta">%(meta)s</div>
     </div>
-    <div class="hero-visual hero-photo"><img src="%(pre)sassets/img/site/hero-hibiscus.jpg" alt="%(hero_alt)s" decoding="async"><div class="hero-tag">%(tag)s</div></div>
+    <div class="hero-visual hero-photo"><img src="%(pre)sassets/img/site/hero-fennel.jpg" alt="%(hero_alt)s" decoding="async"><div class="hero-tag">%(tag)s</div></div>
   </div>
 </section>
 
@@ -790,9 +789,9 @@ def build_home(lang):
 </section>
 %(quote)s
 </main>
-%(footer)s""" % dict(h1=h1, lead=lead, ctas=ctas, meta=meta, bg="", art=hero_art(), tag=("<b>كركديه سائب</b> مُفرز وجاهز للتعبئة" if lang == "ar" else "<b>Bulk hibiscus</b> graded and ready for packing"),
+%(footer)s""" % dict(h1=h1, lead=lead, ctas=ctas, meta=meta, bg="", art=hero_art(), tag=("<b>شمر</b> من مزارع الفيوم" if lang == "ar" else "<b>Fennel</b> from our Fayoum farms"),
                      pre=("../" if lang == "en" else ""),
-                     hero_alt=("كركديه مجفف سائب — دفعة جاهزة للفرز والتعبئة" if lang == "ar" else "Dried hibiscus in bulk, a graded lot ready for packing"),
+                     hero_alt=("شمر مجفف في طبق فخاري، دفعة جاهزة للتصدير" if lang == "ar" else "Dried fennel in a terracotta bowl, a lot ready for export"),
                      trust_label="لماذا نحن" if lang == "ar" else "Why us", trust=trust_html,
                      cat_h="محاصيلنا" if lang == "ar" else "What we supply", sec_lead=sec_lead, groups=groups,
                      all=t["all"], arrow=arrow(), fields=about_photo(lang), about_h=about_h, about_p=about_p,

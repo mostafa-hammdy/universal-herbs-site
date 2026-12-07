@@ -28,8 +28,11 @@ Accepted: .jpg .jpeg .png .webp. Any size; CSS crops to the same frame everywher
 (`object-fit: cover`, 4:5 on product pages, 1:1 on cards). No code change, no HTML edit.
 Remove the file and the botanical plate comes back.
 
-Full-bleed site photos live in `assets/img/site/` and are wired by name in `build/build.py`:
-`hibiscus-export.jpg` (export page band). The quality page band was removed at the client's request.
+Site photos live in `assets/img/site/` and are wired by name in `build/build.py`:
+`hero-fennel.jpg` (home hero, framed panel), `hibiscus-export.jpg` (home/about band),
+`fayoum-map.jpg` (contact map) and `og.jpg` (social share image, 1200x630).
+The hero photograph is the client's own fennel-in-a-bowl shot, cropped from `products/fennel.jpg`.
+The quality page band was removed at the client's request.
 
 **Rule that stays:** no carton, sack or crate carrying another company's brand may appear.
 Bulk, unbranded material only. Crop it out or leave the photo out.
